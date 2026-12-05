@@ -180585,7 +180585,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
   </programme>
   
   
-  <programme start="20261206000000 +0000" stop="20261206060000 +0000" channel="TRACE_MUZICA">
+  <programme start="20261207000000 +0000" stop="20261207060006 +0000" channel="TRACE_MUZICA">
     
     
     <prod_key_test/>
@@ -180627,965 +180627,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <date>20261218</date>
     
     
-    <length units="minutes">21600</length>
-    
-    
-    <episode-num system="1653">1653</episode-num>
-    
-    
-    <episode-num system="assetID">MUZIKA BY NIGHT</episode-num>
-    
-    
-    <credits/>
-    
-    
-    <video>
-      
-      
-      <present>yes</present>
-      
-      
-      <colour>yes</colour>
-      
-      
-      <quality>1920x1024</quality>
-      
-    
-    </video>
-    
-    
-    <rating/>
-    
-    
-    <audio>
-      
-      
-      <present>yes</present>
-      
-      
-      <stereo>stereo</stereo>
-      
-    
-    </audio>
-    
-  
-  </programme>
-  
-  
-  <programme start="20261206060000 +0000" stop="20261206080000 +0000" channel="TRACE_MUZICA">
-    
-    
-    <prod_key_test/>
-    
-    
-    <title lang="EN">WAKE UP</title>
-    
-    
-    <category lang="EN"/>
-    
-    
-    <desc lang="EN">Wake Up to your favourite Ethiopian hits to help you kick start your day the right way</desc>
-    
-    
-    <title lang="FR">WAKE UP</title>
-    
-    
-    <category lang="FR"/>
-    
-    
-    <desc lang="FR">Réveillez-vous au son de vos tubes éthiopiens préférés pour commencer la journée du bon pied.  </desc>
-    
-    
-    <title lang="PT">WAKE UP</title>
-    
-    
-    <category lang="PT"/>
-    
-    
-    <desc lang="PT">Acorde com os seus êxitos etíopes favoritos para o ajudar a começar o dia da melhor forma 
-</desc>
-    
-    
-    <icon src="https://filesapp.trace.tv/test/files/images/source/Trace_TV_Logo_w_1280_h_329.png" width="1920" height="1080"/>
-    
-    
-    <language/>
-    
-    
-    <date>20261218</date>
-    
-    
-    <length units="minutes">7200</length>
-    
-    
-    <episode-num system="1653">1653</episode-num>
-    
-    
-    <episode-num system="assetID">WAKE UP</episode-num>
-    
-    
-    <credits/>
-    
-    
-    <video>
-      
-      
-      <present>yes</present>
-      
-      
-      <colour>yes</colour>
-      
-      
-      <quality>1920x1024</quality>
-      
-    
-    </video>
-    
-    
-    <rating/>
-    
-    
-    <audio>
-      
-      
-      <present>yes</present>
-      
-      
-      <stereo>stereo</stereo>
-      
-    
-    </audio>
-    
-  
-  </programme>
-  
-  
-  <programme start="20261206080000 +0000" stop="20261206090000 +0000" channel="TRACE_MUZICA">
-    
-    
-    <prod_key_test/>
-    
-    
-    <title lang="EN">ESKISTA VIBES</title>
-    
-    
-    <category lang="EN"/>
-    
-    
-    <desc lang="EN">Two hours of nothing but the best Ethiopian Traditional Dance Music on Eskista Vibes</desc>
-    
-    
-    <title lang="FR">ESKISTA VIBES</title>
-    
-    
-    <category lang="FR"/>
-    
-    
-    <desc lang="FR">Deux heures de rien d'autre que la meilleure musique de danse traditionnelle éthiopienne sur Eskista Vibes</desc>
-    
-    
-    <title lang="PT">ESKISTA VIBES</title>
-    
-    
-    <category lang="PT"/>
-    
-    
-    <desc lang="PT">Duas horas de nada além da melhor música de dança tradicional etíope no Eskista Vibes</desc>
-    
-    
-    <icon src="https://filesapp.trace.tv/test/files/images/source/Trace_TV_Logo_w_1280_h_329.png" width="1920" height="1080"/>
-    
-    
-    <language/>
-    
-    
-    <date>20261218</date>
-    
-    
-    <length units="minutes">3600</length>
-    
-    
-    <episode-num system="1649">1649</episode-num>
-    
-    
-    <episode-num system="assetID">ESKISTA VIBES</episode-num>
-    
-    
-    <credits/>
-    
-    
-    <video>
-      
-      
-      <present>yes</present>
-      
-      
-      <colour>yes</colour>
-      
-      
-      <quality>1920x1024</quality>
-      
-    
-    </video>
-    
-    
-    <rating/>
-    
-    
-    <audio>
-      
-      
-      <present>yes</present>
-      
-      
-      <stereo>stereo</stereo>
-      
-    
-    </audio>
-    
-  
-  </programme>
-  
-  
-  <programme start="20261206090000 +0000" stop="20261206120000 +0000" channel="TRACE_MUZICA">
-    
-    
-    <prod_key_test/>
-    
-    
-    <title lang="EN">SUNDAY VIBES</title>
-    
-    
-    <category lang="EN"/>
-    
-    
-    <desc lang="EN">Easy Sunday, a time to enjoy your day with the finest hits from Ethiopia</desc>
-    
-    
-    <title lang="FR">SUNDAY VIBES</title>
-    
-    
-    <category lang="FR"/>
-    
-    
-    <desc lang="FR">Easy Sunday, le moment de profiter de votre journée avec les meilleurs tubes éthiopiens</desc>
-    
-    
-    <title lang="PT">SUNDAY VIBES</title>
-    
-    
-    <category lang="PT"/>
-    
-    
-    <desc lang="PT">Domingo fácil, um momento para aproveitar o dia com os melhores sucessos da Etiópia</desc>
-    
-    
-    <icon src="https://filesapp.trace.tv/test/files/images/source/Trace_TV_Logo_w_1280_h_329.png" width="1920" height="1080"/>
-    
-    
-    <language/>
-    
-    
-    <date>20261218</date>
-    
-    
-    <length units="minutes">10800</length>
-    
-    
-    <episode-num system="1110">1110</episode-num>
-    
-    
-    <episode-num system="assetID">SUNDAY VIBES</episode-num>
-    
-    
-    <credits/>
-    
-    
-    <video>
-      
-      
-      <present>yes</present>
-      
-      
-      <colour>yes</colour>
-      
-      
-      <quality>1920x1024</quality>
-      
-    
-    </video>
-    
-    
-    <rating/>
-    
-    
-    <audio>
-      
-      
-      <present>yes</present>
-      
-      
-      <stereo>stereo</stereo>
-      
-    
-    </audio>
-    
-  
-  </programme>
-  
-  
-  <programme start="20261206120000 +0000" stop="20261206134500 +0000" channel="TRACE_MUZICA">
-    
-    
-    <prod_key_test/>
-    
-    
-    <title lang="EN">HIT 30</title>
-    
-    
-    <category lang="EN"/>
-    
-    
-    <desc lang="EN">The ranking of the 30 biggest Hits of the moment </desc>
-    
-    
-    <title lang="FR">HIT 30</title>
-    
-    
-    <category lang="FR"/>
-    
-    
-    <desc lang="FR">Le classement des 30 plus grands hits du moment.  </desc>
-    
-    
-    <title lang="PT">HIT 30</title>
-    
-    
-    <category lang="PT"/>
-    
-    
-    <desc lang="PT">O ranking dos 30 maiores êxitos do momento  </desc>
-    
-    
-    <icon src="https://filesapp.trace.tv/test/files/images/source/Trace_TV_Logo_w_1280_h_329.png" width="1920" height="1080"/>
-    
-    
-    <language/>
-    
-    
-    <date>20261218</date>
-    
-    
-    <length units="minutes">6300</length>
-    
-    
-    <episode-num system="1384">1384</episode-num>
-    
-    
-    <episode-num system="assetID">HIT 30</episode-num>
-    
-    
-    <credits/>
-    
-    
-    <video>
-      
-      
-      <present>yes</present>
-      
-      
-      <colour>yes</colour>
-      
-      
-      <quality>1920x1024</quality>
-      
-    
-    </video>
-    
-    
-    <rating/>
-    
-    
-    <audio>
-      
-      
-      <present>yes</present>
-      
-      
-      <stereo>stereo</stereo>
-      
-    
-    </audio>
-    
-  
-  </programme>
-  
-  
-  <programme start="20261206134500 +0000" stop="20261206140000 +0000" channel="TRACE_MUZICA">
-    
-    
-    <prod_key_test/>
-    
-    
-    <title lang="EN">HITS NON STOP</title>
-    
-    
-    <category lang="EN"/>
-    
-    
-    <desc lang="EN">Don't stress the small things in life like your favourite HIT song not making it onto top charts and enjoy a playlist made just for you, compliments of Hits Non' Stop!</desc>
-    
-    
-    <title lang="FR">HITS NON STOP</title>
-    
-    
-    <category lang="FR"/>
-    
-    
-    <desc lang="FR">Ne stressez pas sur les petites choses de la vie, comme votre chanson HIT préférée qui ne figure pas dans les meilleurs charts et profitez d'une playlist faite juste pour vous, gracieuseté de Hits Non' Stop !</desc>
-    
-    
-    <title lang="PT">HITS NON STOP</title>
-    
-    
-    <category lang="PT"/>
-    
-    
-    <desc lang="PT">Não se estresse com as pequenas coisas da vida, como sua música HIT favorita não chegar ao topo das paradas e desfrute de uma lista de reprodução feita especialmente para você, cortesia de Hits Non' Stop!</desc>
-    
-    
-    <icon src="https://filesapp.trace.tv/test/files/images/source/Trace_TV_Logo_w_1280_h_329.png" width="1920" height="1080"/>
-    
-    
-    <language/>
-    
-    
-    <date>20261218</date>
-    
-    
-    <length units="minutes">900</length>
-    
-    
-    <episode-num system="1518">1518</episode-num>
-    
-    
-    <episode-num system="assetID">HITS NON STOP</episode-num>
-    
-    
-    <credits/>
-    
-    
-    <video>
-      
-      
-      <present>yes</present>
-      
-      
-      <colour>yes</colour>
-      
-      
-      <quality>1920x1024</quality>
-      
-    
-    </video>
-    
-    
-    <rating/>
-    
-    
-    <audio>
-      
-      
-      <present>yes</present>
-      
-      
-      <stereo>stereo</stereo>
-      
-    
-    </audio>
-    
-  
-  </programme>
-  
-  
-  <programme start="20261206140000 +0000" stop="20261206160000 +0000" channel="TRACE_MUZICA">
-    
-    
-    <prod_key_test/>
-    
-    
-    <title lang="EN">MUZIKA VIBES</title>
-    
-    
-    <category lang="EN"/>
-    
-    
-    <desc lang="EN">2 hours of Ethio Curated Music ranging from the greatest to latest hits </desc>
-    
-    
-    <title lang="FR">MUZIKA VIBES</title>
-    
-    
-    <category lang="FR"/>
-    
-    
-    <desc lang="FR">2 heures de musique éthiopienne, des plus grands aux plus récents succès.  </desc>
-    
-    
-    <title lang="PT">MUZIKA VIBES</title>
-    
-    
-    <category lang="PT"/>
-    
-    
-    <desc lang="PT">2 horas de música etíope com curadoria, desde os maiores aos mais recentes êxitos  </desc>
-    
-    
-    <icon src="https://filesapp.trace.tv/test/files/images/source/Trace_TV_Logo_w_1280_h_329.png" width="1920" height="1080"/>
-    
-    
-    <language/>
-    
-    
-    <date>20261218</date>
-    
-    
-    <length units="minutes">7200</length>
-    
-    
-    <episode-num system="1415">1415</episode-num>
-    
-    
-    <episode-num system="assetID">MUZIKA VIBES</episode-num>
-    
-    
-    <credits/>
-    
-    
-    <video>
-      
-      
-      <present>yes</present>
-      
-      
-      <colour>yes</colour>
-      
-      
-      <quality>1920x1024</quality>
-      
-    
-    </video>
-    
-    
-    <rating/>
-    
-    
-    <audio>
-      
-      
-      <present>yes</present>
-      
-      
-      <stereo>stereo</stereo>
-      
-    
-    </audio>
-    
-  
-  </programme>
-  
-  
-  <programme start="20261206160000 +0000" stop="20261206170000 +0000" channel="TRACE_MUZICA">
-    
-    
-    <prod_key_test/>
-    
-    
-    <title lang="EN">YENE ZEMA</title>
-    
-    
-    <category lang="EN"/>
-    
-    
-    <desc lang="EN">1 hour of  Ethiopian ladies Music.</desc>
-    
-    
-    <title lang="FR">YENE ZEMA</title>
-    
-    
-    <category lang="FR"/>
-    
-    
-    <desc lang="FR">1 heure de musique de dames éthiopiennes.</desc>
-    
-    
-    <title lang="PT">YENE ZEMA</title>
-    
-    
-    <category lang="PT"/>
-    
-    
-    <desc lang="PT">1 hora de música feminina etíope.</desc>
-    
-    
-    <icon src="https://filesapp.trace.tv/test/files/images/source/Trace_TV_Logo_w_1280_h_329.png" width="1920" height="1080"/>
-    
-    
-    <language/>
-    
-    
-    <date>20261218</date>
-    
-    
-    <length units="minutes">3600</length>
-    
-    
-    <episode-num system="1745">1745</episode-num>
-    
-    
-    <episode-num system="assetID">YENE ZEMA</episode-num>
-    
-    
-    <credits/>
-    
-    
-    <video>
-      
-      
-      <present>yes</present>
-      
-      
-      <colour>yes</colour>
-      
-      
-      <quality>1920x1024</quality>
-      
-    
-    </video>
-    
-    
-    <rating/>
-    
-    
-    <audio>
-      
-      
-      <present>yes</present>
-      
-      
-      <stereo>stereo</stereo>
-      
-    
-    </audio>
-    
-  
-  </programme>
-  
-  
-  <programme start="20261206170000 +0000" stop="20261206190000 +0000" channel="TRACE_MUZICA">
-    
-    
-    <prod_key_test/>
-    
-    
-    <title lang="EN">MUZIKA VIBES</title>
-    
-    
-    <category lang="EN"/>
-    
-    
-    <desc lang="EN">2 hours of Ethio Curated Music ranging from the greatest to latest hits </desc>
-    
-    
-    <title lang="FR">MUZIKA VIBES</title>
-    
-    
-    <category lang="FR"/>
-    
-    
-    <desc lang="FR">2 heures de musique éthiopienne, des plus grands aux plus récents succès.  </desc>
-    
-    
-    <title lang="PT">MUZIKA VIBES</title>
-    
-    
-    <category lang="PT"/>
-    
-    
-    <desc lang="PT">2 horas de música etíope com curadoria, desde os maiores aos mais recentes êxitos  </desc>
-    
-    
-    <icon src="https://filesapp.trace.tv/test/files/images/source/Trace_TV_Logo_w_1280_h_329.png" width="1920" height="1080"/>
-    
-    
-    <language/>
-    
-    
-    <date>20261218</date>
-    
-    
-    <length units="minutes">7200</length>
-    
-    
-    <episode-num system="1416">1416</episode-num>
-    
-    
-    <episode-num system="assetID">MUZIKA VIBES</episode-num>
-    
-    
-    <credits/>
-    
-    
-    <video>
-      
-      
-      <present>yes</present>
-      
-      
-      <colour>yes</colour>
-      
-      
-      <quality>1920x1024</quality>
-      
-    
-    </video>
-    
-    
-    <rating/>
-    
-    
-    <audio>
-      
-      
-      <present>yes</present>
-      
-      
-      <stereo>stereo</stereo>
-      
-    
-    </audio>
-    
-  
-  </programme>
-  
-  
-  <programme start="20261206190000 +0000" stop="20261206200000 +0000" channel="TRACE_MUZICA">
-    
-    
-    <prod_key_test/>
-    
-    
-    <title lang="EN">STREAM IT</title>
-    
-    
-    <category lang="EN"/>
-    
-    
-    <desc lang="EN">Tap into the most streamed Ethiopian anthems, where the beats are heavy, the vibes are electric, and every track is pure fire!</desc>
-    
-    
-    <title lang="FR">STREAM IT</title>
-    
-    
-    <category lang="FR"/>
-    
-    
-    <desc lang="FR">Exploitez les hymnes éthiopiens les plus écoutés, où les rythmes sont lourds, les vibrations sont électriques et chaque morceau est un pur feu !</desc>
-    
-    
-    <title lang="PT">STREAM IT</title>
-    
-    
-    <category lang="PT"/>
-    
-    
-    <desc lang="PT">Aproveite os hinos etíopes mais transmitidos, onde as batidas são pesadas, as vibrações são elétricas e cada faixa é puro fogo!</desc>
-    
-    
-    <icon src="https://filesapp.trace.tv/test/files/images/source/Trace_TV_Logo_w_1280_h_329.png" width="1920" height="1080"/>
-    
-    
-    <language/>
-    
-    
-    <date>20261218</date>
-    
-    
-    <length units="minutes">3600</length>
-    
-    
-    <episode-num system="1708">1708</episode-num>
-    
-    
-    <episode-num system="assetID">STREAM IT</episode-num>
-    
-    
-    <credits/>
-    
-    
-    <video>
-      
-      
-      <present>yes</present>
-      
-      
-      <colour>yes</colour>
-      
-      
-      <quality>1920x1024</quality>
-      
-    
-    </video>
-    
-    
-    <rating/>
-    
-    
-    <audio>
-      
-      
-      <present>yes</present>
-      
-      
-      <stereo>stereo</stereo>
-      
-    
-    </audio>
-    
-  
-  </programme>
-  
-  
-  <programme start="20261206200000 +0000" stop="20261207000000 +0000" channel="TRACE_MUZICA">
-    
-    
-    <prod_key_test/>
-    
-    
-    <title lang="EN">MUZIKA VIBES</title>
-    
-    
-    <category lang="EN"/>
-    
-    
-    <desc lang="EN">Ethiopian Curated Music ranging from the greatest to latest hits</desc>
-    
-    
-    <title lang="FR">MUZIKA VIBES</title>
-    
-    
-    <category lang="FR"/>
-    
-    
-    <desc lang="FR">Musique éthiopienne organisée allant des plus grands succès aux derniers succès</desc>
-    
-    
-    <title lang="PT">MUZIKA VIBES</title>
-    
-    
-    <category lang="PT"/>
-    
-    
-    <desc lang="PT">Música com curadoria etíope, variando dos maiores aos mais recentes sucessos</desc>
-    
-    
-    <icon src="https://filesapp.trace.tv/test/files/images/source/Trace_TV_Logo_w_1280_h_329.png" width="1920" height="1080"/>
-    
-    
-    <language/>
-    
-    
-    <date>20261218</date>
-    
-    
-    <length units="minutes">14400</length>
-    
-    
-    <episode-num system="1196">1196</episode-num>
-    
-    
-    <episode-num system="assetID">MUZIKA VIBES</episode-num>
-    
-    
-    <credits/>
-    
-    
-    <video>
-      
-      
-      <present>yes</present>
-      
-      
-      <colour>yes</colour>
-      
-      
-      <quality>1920x1024</quality>
-      
-    
-    </video>
-    
-    
-    <rating/>
-    
-    
-    <audio>
-      
-      
-      <present>yes</present>
-      
-      
-      <stereo>stereo</stereo>
-      
-    
-    </audio>
-    
-  
-  </programme>
-  
-  
-  <programme start="20261207000000 +0000" stop="20261207060000 +0000" channel="TRACE_MUZICA">
-    
-    
-    <prod_key_test/>
-    
-    
-    <title lang="EN">MUZIKA BY NIGHT</title>
-    
-    
-    <category lang="EN"/>
-    
-    
-    <desc lang="EN">100% Music, 100% Ethiopian</desc>
-    
-    
-    <title lang="FR">MUZIKA BY NIGHT</title>
-    
-    
-    <category lang="FR"/>
-    
-    
-    <desc lang="FR">100% Musique, 100% Ethiopienne</desc>
-    
-    
-    <title lang="PT">MUZIKA BY NIGHT</title>
-    
-    
-    <category lang="PT"/>
-    
-    
-    <desc lang="PT">100% Música, 100% Etíope</desc>
-    
-    
-    <icon src="https://filesapp.trace.tv/test/files/images/source/Trace_TV_Logo_w_1280_h_329.png" width="1920" height="1080"/>
-    
-    
-    <language/>
-    
-    
-    <date>20261218</date>
-    
-    
-    <length units="minutes">21600</length>
+    <length units="minutes">21606.5</length>
     
     
     <episode-num system="1654">1654</episode-num>
@@ -181630,7 +180672,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
   </programme>
   
   
-  <programme start="20261207060000 +0000" stop="20261207080000 +0000" channel="TRACE_MUZICA">
+  <programme start="20261207060006 +0000" stop="20261207080006 +0000" channel="TRACE_MUZICA">
     
     
     <prod_key_test/>
@@ -181673,7 +180715,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <date>20261218</date>
     
     
-    <length units="minutes">7200</length>
+    <length units="minutes">7200.2</length>
     
     
     <episode-num system="1654">1654</episode-num>
@@ -181718,7 +180760,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
   </programme>
   
   
-  <programme start="20261207080000 +0000" stop="20261207090000 +0000" channel="TRACE_MUZICA">
+  <programme start="20261207080006 +0000" stop="20261207090003 +0000" channel="TRACE_MUZICA">
     
     
     <prod_key_test/>
@@ -181760,7 +180802,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <date>20261218</date>
     
     
-    <length units="minutes">3600</length>
+    <length units="minutes">3596.7</length>
     
     
     <episode-num system="1650">1650</episode-num>
@@ -181805,7 +180847,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
   </programme>
   
   
-  <programme start="20261207090000 +0000" stop="20261207104500 +0000" channel="TRACE_MUZICA">
+  <programme start="20261207090003 +0000" stop="20261207111251 +0000" channel="TRACE_MUZICA">
     
     
     <prod_key_test/>
@@ -181847,7 +180889,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <date>20261218</date>
     
     
-    <length units="minutes">6300</length>
+    <length units="minutes">7968.3</length>
     
     
     <episode-num system="1385">1385</episode-num>
@@ -181892,7 +180934,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
   </programme>
   
   
-  <programme start="20261207104500 +0000" stop="20261207110000 +0000" channel="TRACE_MUZICA">
+  <programme start="20261207111251 +0000" stop="20261207120008 +0000" channel="TRACE_MUZICA">
     
     
     <prod_key_test/>
@@ -181934,94 +180976,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <date>20261218</date>
     
     
-    <length units="minutes">900</length>
-    
-    
-    <episode-num system="1519">1519</episode-num>
-    
-    
-    <episode-num system="assetID">HITS NON STOP</episode-num>
-    
-    
-    <credits/>
-    
-    
-    <video>
-      
-      
-      <present>yes</present>
-      
-      
-      <colour>yes</colour>
-      
-      
-      <quality>1920x1024</quality>
-      
-    
-    </video>
-    
-    
-    <rating/>
-    
-    
-    <audio>
-      
-      
-      <present>yes</present>
-      
-      
-      <stereo>stereo</stereo>
-      
-    
-    </audio>
-    
-  
-  </programme>
-  
-  
-  <programme start="20261207110000 +0000" stop="20261207120000 +0000" channel="TRACE_MUZICA">
-    
-    
-    <prod_key_test/>
-    
-    
-    <title lang="EN">HITS NON STOP</title>
-    
-    
-    <category lang="EN"/>
-    
-    
-    <desc lang="EN">Don't stress the small things in life like your favourite HIT song not making it onto top charts and enjoy a playlist made just for you, compliments of Hits Non' Stop!</desc>
-    
-    
-    <title lang="FR">HITS NON STOP</title>
-    
-    
-    <category lang="FR"/>
-    
-    
-    <desc lang="FR">Ne stressez pas sur les petites choses de la vie, comme votre chanson HIT préférée qui ne figure pas dans les meilleurs charts et profitez d'une playlist faite juste pour vous, gracieuseté de Hits Non' Stop !</desc>
-    
-    
-    <title lang="PT">HITS NON STOP</title>
-    
-    
-    <category lang="PT"/>
-    
-    
-    <desc lang="PT">Não se estresse com as pequenas coisas da vida, como sua música HIT favorita não chegar ao topo das paradas e desfrute de uma lista de reprodução feita especialmente para você, cortesia de Hits Non' Stop!</desc>
-    
-    
-    <icon src="https://filesapp.trace.tv/test/files/images/source/Trace_TV_Logo_w_1280_h_329.png" width="1920" height="1080"/>
-    
-    
-    <language/>
-    
-    
-    <date>20261218</date>
-    
-    
-    <length units="minutes">3600</length>
+    <length units="minutes">2836.8</length>
     
     
     <episode-num system="1602">1602</episode-num>
@@ -182066,7 +181021,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
   </programme>
   
   
-  <programme start="20261207120000 +0000" stop="20261207130000 +0000" channel="TRACE_MUZICA">
+  <programme start="20261207120008 +0000" stop="20261207125959 +0000" channel="TRACE_MUZICA">
     
     
     <prod_key_test/>
@@ -182108,7 +181063,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <date>20261218</date>
     
     
-    <length units="minutes">3600</length>
+    <length units="minutes">3591</length>
     
     
     <episode-num system="1746">1746</episode-num>
@@ -182153,7 +181108,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
   </programme>
   
   
-  <programme start="20261207130000 +0000" stop="20261207140000 +0000" channel="TRACE_MUZICA">
+  <programme start="20261207125959 +0000" stop="20261207140003 +0000" channel="TRACE_MUZICA">
     
     
     <prod_key_test/>
@@ -182195,7 +181150,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <date>20261218</date>
     
     
-    <length units="minutes">3600</length>
+    <length units="minutes">3604.2</length>
     
     
     <episode-num system="2123">2123</episode-num>
@@ -182240,7 +181195,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
   </programme>
   
   
-  <programme start="20261207140000 +0000" stop="20261207150000 +0000" channel="TRACE_MUZICA">
+  <programme start="20261207140003 +0000" stop="20261207142804 +0000" channel="TRACE_MUZICA">
     
     
     <prod_key_test/>
@@ -182282,7 +181237,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <date>20261218</date>
     
     
-    <length units="minutes">3600</length>
+    <length units="minutes">1680.2</length>
     
     
     <episode-num system="1111">1111</episode-num>
@@ -182327,7 +181282,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
   </programme>
   
   
-  <programme start="20261207150000 +0000" stop="20261207160000 +0000" channel="TRACE_MUZICA">
+  <programme start="20261207142804 +0000" stop="20261207160021 +0000" channel="TRACE_MUZICA">
     
     
     <prod_key_test/>
@@ -182369,7 +181324,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <date>20261218</date>
     
     
-    <length units="minutes">3600</length>
+    <length units="minutes">5536.8</length>
     
     
     <episode-num system="1603">1603</episode-num>
@@ -182414,7 +181369,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
   </programme>
   
   
-  <programme start="20261207160000 +0000" stop="20261207170000 +0000" channel="TRACE_MUZICA">
+  <programme start="20261207160021 +0000" stop="20261207170009 +0000" channel="TRACE_MUZICA">
     
     
     <prod_key_test/>
@@ -182456,7 +181411,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <date>20261218</date>
     
     
-    <length units="minutes">3600</length>
+    <length units="minutes">3588.7</length>
     
     
     <episode-num system="1369">1369</episode-num>
@@ -182501,7 +181456,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
   </programme>
   
   
-  <programme start="20261207170000 +0000" stop="20261207190000 +0000" channel="TRACE_MUZICA">
+  <programme start="20261207170009 +0000" stop="20261207190013 +0000" channel="TRACE_MUZICA">
     
     
     <prod_key_test/>
@@ -182543,7 +181498,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <date>20261218</date>
     
     
-    <length units="minutes">7200</length>
+    <length units="minutes">7203.3</length>
     
     
     <episode-num system="1417">1417</episode-num>
@@ -182588,7 +181543,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
   </programme>
   
   
-  <programme start="20261207190000 +0000" stop="20261207200000 +0000" channel="TRACE_MUZICA">
+  <programme start="20261207190013 +0000" stop="20261207200010 +0000" channel="TRACE_MUZICA">
     
     
     <prod_key_test/>
@@ -182630,7 +181585,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <date>20261218</date>
     
     
-    <length units="minutes">3600</length>
+    <length units="minutes">3597.6</length>
     
     
     <episode-num system="1709">1709</episode-num>
@@ -182675,7 +181630,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
   </programme>
   
   
-  <programme start="20261207200000 +0000" stop="20261207210000 +0000" channel="TRACE_MUZICA">
+  <programme start="20261207200010 +0000" stop="20261207210013 +0000" channel="TRACE_MUZICA">
     
     
     <prod_key_test/>
@@ -182718,7 +181673,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <date>20261218</date>
     
     
-    <length units="minutes">3600</length>
+    <length units="minutes">3602.5</length>
     
     
     <episode-num system="1464">1464</episode-num>
@@ -182763,7 +181718,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
   </programme>
   
   
-  <programme start="20261207210000 +0000" stop="20261208000000 +0000" channel="TRACE_MUZICA">
+  <programme start="20261207210013 +0000" stop="20261208000034 +0000" channel="TRACE_MUZICA">
     
     
     <prod_key_test/>
@@ -182805,7 +181760,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <date>20261218</date>
     
     
-    <length units="minutes">10800</length>
+    <length units="minutes">10821.5</length>
     
     
     <episode-num system="1553">1553</episode-num>
