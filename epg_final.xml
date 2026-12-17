@@ -104,94 +104,7 @@
     <display-name>Trace Urban Dom</display-name>
     <icon src="https://media.umbraco.io/trace-backoffice/r3mklqsu/01_2024_trace-_eng_tv-channels-logos-with-zone-inclusion_trace-urban-caribbean-indian-ocean_1200x800_v1.jpg"/>
   </channel>
-  <programme start="20261216000000 +0000" stop="20261216010033 +0000" channel="TRACE_IVOIRE">
-    
-    
-    <prod_key_test/>
-    
-    
-    <title lang="EN">LA NUIT C'EST LA NUIT </title>
-    
-    
-    <category lang="EN"/>
-    
-    
-    <desc lang="EN">Sleepless? Stay tuned for all-night music vibes.</desc>
-    
-    
-    <title lang="FR">LA NUIT CEST LA NUIT </title>
-    
-    
-    <category lang="FR"/>
-    
-    
-    <desc lang="FR">Vous avez une insomnie ? Ou vous voulez passer la nuit en musique ? Restez skotchez sur Trace ivoire car; LA NUIT C'EST LA NUIT, tous les chats sont gris</desc>
-    
-    
-    <title lang="PT">LA NUIT C'EST LA NUIT </title>
-    
-    
-    <category lang="PT"/>
-    
-    
-    <desc lang="PT">Insônia? Quer passar a noite na música? Fique ligado na TRACE IVOIRE: LA NUIT C’EST LA NUIT!</desc>
-    
-    
-    <icon src="https://filesapp.trace.tv/test/files/images/source/Trace_TV_Logo_w_1280_h_329.png" width="1920" height="1080"/>
-    
-    
-    <language/>
-    
-    
-    <date>20261230</date>
-    
-    
-    <length units="minutes">3633.7</length>
-    
-    
-    <episode-num system="341">341</episode-num>
-    
-    
-    <episode-num system="assetID">LA NUIT C'EST LA NUIT</episode-num>
-    
-    
-    <credits/>
-    
-    
-    <video>
-      
-      
-      <present>yes</present>
-      
-      
-      <colour>yes</colour>
-      
-      
-      <quality>1920x1024</quality>
-      
-    
-    </video>
-    
-    
-    <rating/>
-    
-    
-    <audio>
-      
-      
-      <present>yes</present>
-      
-      
-      <stereo>stereo</stereo>
-      
-    
-    </audio>
-    
-  
-  </programme>
-  
-  
-  <programme start="20261216060032 +0000" stop="20261216080032 +0000" channel="TRACE_IVOIRE">
+  <programme start="20261218060026 +0000" stop="20261218080032 +0000" channel="TRACE_IVOIRE">
     
     
     <prod_key_test/>
@@ -230,276 +143,10 @@
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
-    <length units="minutes">7200</length>
-    
-    
-    <episode-num system="732">732</episode-num>
-    
-    
-    <episode-num system="assetID">GOOD MORNING</episode-num>
-    
-    
-    <credits/>
-    
-    
-    <video>
-      
-      
-      <present>yes</present>
-      
-      
-      <colour>yes</colour>
-      
-      
-      <quality>1920x1024</quality>
-      
-    
-    </video>
-    
-    
-    <rating/>
-    
-    
-    <audio>
-      
-      
-      <present>yes</present>
-      
-      
-      <stereo>stereo</stereo>
-      
-    
-    </audio>
-    
-  
-  </programme>
-  
-  
-  <programme start="20261218000000 +0000" stop="20261218040000 +0000" channel="TRACE_IVOIRE">
-    
-    
-    <prod_key_test/>
-    
-    
-    <title lang="EN">LA NUIT C'EST LA NUIT</title>
-    
-    
-    <category lang="EN"/>
-    
-    
-    <desc lang="EN">Sleepless? Stay tuned for all-night music vibes.</desc>
-    
-    
-    <title lang="FR">LA NUIT CEST LA NUIT</title>
-    
-    
-    <category lang="FR"/>
-    
-    
-    <desc lang="FR"> 
-  
-Vous avez une insomnie ? Ou vous voulez passer la nuit en musique ? Restez skotchez sur Trace ivoire car; LA NUIT C'EST LA NUIT, tous les chats sont gris. </desc>
-    
-    
-    <title lang="PT">LA NUIT C'EST LA NUIT</title>
-    
-    
-    <category lang="PT"/>
-    
-    
-    <desc lang="PT">Insônia? Quer passar a noite na música? Fique ligado na TRACE IVOIRE: LA NUIT C’EST LA NUIT!</desc>
-    
-    
-    <icon src="https://filesapp.trace.tv/test/files/images/source/Trace_TV_Logo_w_1280_h_329.png" width="1920" height="1080"/>
-    
-    
-    <language/>
-    
-    
-    <date>20261230</date>
-    
-    
-    <length units="minutes">14400</length>
-    
-    
-    <episode-num system="140">140</episode-num>
-    
-    
-    <episode-num system="assetID">LA NUIT C'EST LA NUIT</episode-num>
-    
-    
-    <credits/>
-    
-    
-    <video>
-      
-      
-      <present>yes</present>
-      
-      
-      <colour>yes</colour>
-      
-      
-      <quality>1920x1024</quality>
-      
-    
-    </video>
-    
-    
-    <rating/>
-    
-    
-    <audio>
-      
-      
-      <present>yes</present>
-      
-      
-      <stereo>stereo</stereo>
-      
-    
-    </audio>
-    
-  
-  </programme>
-  
-  
-  <programme start="20261218040000 +0000" stop="20261218060000 +0000" channel="TRACE_IVOIRE">
-    
-    
-    <prod_key_test/>
-    
-    
-    <title lang="EN">DU MATIN</title>
-    
-    
-    <category lang="EN"/>
-    
-    
-    <desc lang="EN">Morning team here to boost your day with powerful hits.</desc>
-    
-    
-    <title lang="FR">DU MATIN</title>
-    
-    
-    <category lang="FR"/>
-    
-    
-    <desc lang="FR">La team matinale, nous sommes là pour vous booster au réveil avec une séléction des titres les plus tonitruands.</desc>
-    
-    
-    <title lang="PT">DU MATIN</title>
-    
-    
-    <category lang="PT"/>
-    
-    
-    <desc lang="PT"> 
-  
-Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
-</desc>
-    
-    
-    <icon src="https://filesapp.trace.tv/test/files/images/source/Trace_TV_Logo_w_1280_h_329.png" width="1920" height="1080"/>
-    
-    
-    <language/>
-    
-    
-    <date>20261230</date>
-    
-    
-    <length units="minutes">7200</length>
-    
-    
-    <episode-num system="739">739</episode-num>
-    
-    
-    <episode-num system="assetID">DU MATIN ! </episode-num>
-    
-    
-    <credits/>
-    
-    
-    <video>
-      
-      
-      <present>yes</present>
-      
-      
-      <colour>yes</colour>
-      
-      
-      <quality>1920x1024</quality>
-      
-    
-    </video>
-    
-    
-    <rating/>
-    
-    
-    <audio>
-      
-      
-      <present>yes</present>
-      
-      
-      <stereo>stereo</stereo>
-      
-    
-    </audio>
-    
-  
-  </programme>
-  
-  
-  <programme start="20261218060000 +0000" stop="20261218080000 +0000" channel="TRACE_IVOIRE">
-    
-    
-    <prod_key_test/>
-    
-    
-    <title lang="EN">GOOD MORNING</title>
-    
-    
-    <category lang="EN"/>
-    
-    
-    <desc lang="EN">Music to start the morning right and set the tone for the day.</desc>
-    
-    
-    <title lang="FR">GOOD MORNING</title>
-    
-    
-    <category lang="FR"/>
-    
-    
-    <desc lang="FR">De la musique pour bien commencer la matinée et se réchauffer pour le reste de la journée.</desc>
-    
-    
-    <title lang="PT">GOOD MORNING</title>
-    
-    
-    <category lang="PT"/>
-    
-    
-    <desc lang="PT">Música para começar a manhã com energia e aquecer para o resto do dia.</desc>
-    
-    
-    <icon src="https://filesapp.trace.tv/test/files/images/source/Trace_TV_Logo_w_1280_h_329.png" width="1920" height="1080"/>
-    
-    
-    <language/>
-    
-    
-    <date>20261230</date>
-    
-    
-    <length units="minutes">7200</length>
+    <length units="minutes">7206.7</length>
     
     
     <episode-num system="734">734</episode-num>
@@ -544,877 +191,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
   </programme>
   
   
-  <programme start="20261218080000 +0000" stop="20261218090000 +0000" channel="TRACE_IVOIRE">
-    
-    
-    <prod_key_test/>
-    
-    
-    <title lang="EN">HIT 10 </title>
-    
-    
-    <category lang="EN"/>
-    
-    
-    <desc lang="EN">The 10 hottest Ivorian hits of the week.</desc>
-    
-    
-    <title lang="FR">HIT 10 </title>
-    
-    
-    <category lang="FR"/>
-    
-    
-    <desc lang="FR">Chaque semaine, retrouvez les 10 meilleurs titres ivoiriens sur TRACE IVOIRE</desc>
-    
-    
-    <title lang="PT">HIT 10 </title>
-    
-    
-    <category lang="PT"/>
-    
-    
-    <desc lang="PT">Toda semana, os 10 melhores hits marfinenses na TRACE IVOIRE.</desc>
-    
-    
-    <icon src="https://filesapp.trace.tv/test/files/images/source/Trace_TV_Logo_w_1280_h_329.png" width="1920" height="1080"/>
-    
-    
-    <language/>
-    
-    
-    <date>20261230</date>
-    
-    
-    <length units="minutes">3600</length>
-    
-    
-    <episode-num system="1867">1867</episode-num>
-    
-    
-    <episode-num system="assetID">HIT 10 </episode-num>
-    
-    
-    <credits/>
-    
-    
-    <video>
-      
-      
-      <present>yes</present>
-      
-      
-      <colour>yes</colour>
-      
-      
-      <quality>1920x1024</quality>
-      
-    
-    </video>
-    
-    
-    <rating/>
-    
-    
-    <audio>
-      
-      
-      <present>yes</present>
-      
-      
-      <stereo>stereo</stereo>
-      
-    
-    </audio>
-    
-  
-  </programme>
-  
-  
-  <programme start="20261218090000 +0000" stop="20261218120000 +0000" channel="TRACE_IVOIRE">
-    
-    
-    <prod_key_test/>
-    
-    
-    <title lang="EN">OBV YE OH</title>
-    
-    
-    <category lang="EN"/>
-    
-    
-    <desc lang="EN">TRACE brings you the best Ivorian tracks, past and present.</desc>
-    
-    
-    <title lang="FR">OBV YE OH</title>
-    
-    
-    <category lang="FR"/>
-    
-    
-    <desc lang="FR">TRACE met en avant les meilleurs titres ivoiriens entre classiques et hits du moment. </desc>
-    
-    
-    <title lang="PT">OBV YE OH</title>
-    
-    
-    <category lang="PT"/>
-    
-    
-    <desc lang="PT">TRACE apresenta os melhores hits marfinenses, dos clássicos aos sucessos do momento.</desc>
-    
-    
-    <icon src="https://filesapp.trace.tv/test/files/images/source/Trace_TV_Logo_w_1280_h_329.png" width="1920" height="1080"/>
-    
-    
-    <language/>
-    
-    
-    <date>20261230</date>
-    
-    
-    <length units="minutes">10800</length>
-    
-    
-    <episode-num system="174">174</episode-num>
-    
-    
-    <episode-num system="assetID">OBV YE OH ! </episode-num>
-    
-    
-    <credits/>
-    
-    
-    <video>
-      
-      
-      <present>yes</present>
-      
-      
-      <colour>yes</colour>
-      
-      
-      <quality>1920x1024</quality>
-      
-    
-    </video>
-    
-    
-    <rating/>
-    
-    
-    <audio>
-      
-      
-      <present>yes</present>
-      
-      
-      <stereo>stereo</stereo>
-      
-    
-    </audio>
-    
-  
-  </programme>
-  
-  
-  <programme start="20261218120000 +0000" stop="20261218130000 +0000" channel="TRACE_IVOIRE">
-    
-    
-    <prod_key_test/>
-    
-    
-    <title lang="EN">ON DURE PAS AU CHAMPS</title>
-    
-    
-    <category lang="EN"/>
-    
-    
-    <desc lang="EN">Kick off your weekend with festive beats!</desc>
-    
-    
-    <title lang="FR">ON DURE PAS AU CHAMPS</title>
-    
-    
-    <category lang="FR"/>
-    
-    
-    <desc lang="FR">ON DURE PAS AU CHAMPS, on démarre le week-end musicalement!</desc>
-    
-    
-    <title lang="PT">ON DURE PAS AU CHAMPS</title>
-    
-    
-    <category lang="PT"/>
-    
-    
-    <desc lang="PT">Comece o fim de semana com música boa!</desc>
-    
-    
-    <icon src="https://filesapp.trace.tv/test/files/images/source/Trace_TV_Logo_w_1280_h_329.png" width="1920" height="1080"/>
-    
-    
-    <language/>
-    
-    
-    <date>20261230</date>
-    
-    
-    <length units="minutes">3600</length>
-    
-    
-    <episode-num system="68">68</episode-num>
-    
-    
-    <episode-num system="assetID">ON DURE PAS AU CHAMPS</episode-num>
-    
-    
-    <credits/>
-    
-    
-    <video>
-      
-      
-      <present>yes</present>
-      
-      
-      <colour>yes</colour>
-      
-      
-      <quality>1920x1024</quality>
-      
-    
-    </video>
-    
-    
-    <rating/>
-    
-    
-    <audio>
-      
-      
-      <present>yes</present>
-      
-      
-      <stereo>stereo</stereo>
-      
-    
-    </audio>
-    
-  
-  </programme>
-  
-  
-  <programme start="20261218130000 +0000" stop="20261218140000 +0000" channel="TRACE_IVOIRE">
-    
-    
-    <prod_key_test/>
-    
-    
-    <title lang="EN">ZOUGLOU CI </title>
-    
-    
-    <category lang="EN"/>
-    
-    
-    <desc lang="EN">The best of Ivorian zouglou, from timeless classics to new gems.</desc>
-    
-    
-    <title lang="FR">ZOUGLOU CI </title>
-    
-    
-    <category lang="FR"/>
-    
-    
-    <desc lang="FR">Le meilleur du zouglou ivoirien, entre grands classiques et nouveautés.</desc>
-    
-    
-    <title lang="PT">ZOUGLOU CI </title>
-    
-    
-    <category lang="PT"/>
-    
-    
-    <desc lang="PT">O melhor do zouglou marfinense, entre grandes clássicos e novidades.</desc>
-    
-    
-    <icon src="https://filesapp.trace.tv/test/files/images/source/Trace_TV_Logo_w_1280_h_329.png" width="1920" height="1080"/>
-    
-    
-    <language/>
-    
-    
-    <date>20261230</date>
-    
-    
-    <length units="minutes">3600</length>
-    
-    
-    <episode-num system="305">305</episode-num>
-    
-    
-    <episode-num system="assetID">ZOUGLOU CI </episode-num>
-    
-    
-    <credits/>
-    
-    
-    <video>
-      
-      
-      <present>yes</present>
-      
-      
-      <colour>yes</colour>
-      
-      
-      <quality>1920x1024</quality>
-      
-    
-    </video>
-    
-    
-    <rating/>
-    
-    
-    <audio>
-      
-      
-      <present>yes</present>
-      
-      
-      <stereo>stereo</stereo>
-      
-    
-    </audio>
-    
-  
-  </programme>
-  
-  
-  <programme start="20261218140000 +0000" stop="20261218160000 +0000" channel="TRACE_IVOIRE">
-    
-    
-    <prod_key_test/>
-    
-    
-    <title lang="EN">ON DURE PAS AU CHAMPS </title>
-    
-    
-    <category lang="EN"/>
-    
-    
-    <desc lang="EN">The must-have weekend playlist for a perfect vibe.</desc>
-    
-    
-    <title lang="FR">ON DURE PAS AU CHAMPS </title>
-    
-    
-    <category lang="FR"/>
-    
-    
-    <desc lang="FR">ON DURE PAS AU CHAMPS, on démarre le week-end musicalement!</desc>
-    
-    
-    <title lang="PT">ON DURE PAS AU CHAMPS </title>
-    
-    
-    <category lang="PT"/>
-    
-    
-    <desc lang="PT">Comece o fim de semana com música boa!</desc>
-    
-    
-    <icon src="https://filesapp.trace.tv/test/files/images/source/Trace_TV_Logo_w_1280_h_329.png" width="1920" height="1080"/>
-    
-    
-    <language/>
-    
-    
-    <date>20261230</date>
-    
-    
-    <length units="minutes">7200</length>
-    
-    
-    <episode-num system="96">96</episode-num>
-    
-    
-    <episode-num system="assetID">ON DURE PAS AU CHAMPS </episode-num>
-    
-    
-    <credits/>
-    
-    
-    <video>
-      
-      
-      <present>yes</present>
-      
-      
-      <colour>yes</colour>
-      
-      
-      <quality>1920x1024</quality>
-      
-    
-    </video>
-    
-    
-    <rating/>
-    
-    
-    <audio>
-      
-      
-      <present>yes</present>
-      
-      
-      <stereo>stereo</stereo>
-      
-    
-    </audio>
-    
-  
-  </programme>
-  
-  
-  <programme start="20261218160000 +0000" stop="20261218170000 +0000" channel="TRACE_IVOIRE">
-    
-    
-    <prod_key_test/>
-    
-    
-    <title lang="EN">HIT 10 </title>
-    
-    
-    <category lang="EN"/>
-    
-    
-    <desc lang="EN">The 10 hottest Ivorian hits of the week.</desc>
-    
-    
-    <title lang="FR">HIT 10 </title>
-    
-    
-    <category lang="FR"/>
-    
-    
-    <desc lang="FR">Chaque semaine, retrouvez les 10 meilleurs titres ivoiriens sur TRACE IVOIRE</desc>
-    
-    
-    <title lang="PT">HIT 10 </title>
-    
-    
-    <category lang="PT"/>
-    
-    
-    <desc lang="PT">Toda semana, os 10 melhores hits marfinenses na TRACE IVOIRE.</desc>
-    
-    
-    <icon src="https://filesapp.trace.tv/test/files/images/source/Trace_TV_Logo_w_1280_h_329.png" width="1920" height="1080"/>
-    
-    
-    <language/>
-    
-    
-    <date>20261230</date>
-    
-    
-    <length units="minutes">3600</length>
-    
-    
-    <episode-num system="1868">1868</episode-num>
-    
-    
-    <episode-num system="assetID">HIT 10 </episode-num>
-    
-    
-    <credits/>
-    
-    
-    <video>
-      
-      
-      <present>yes</present>
-      
-      
-      <colour>yes</colour>
-      
-      
-      <quality>1920x1024</quality>
-      
-    
-    </video>
-    
-    
-    <rating/>
-    
-    
-    <audio>
-      
-      
-      <present>yes</present>
-      
-      
-      <stereo>stereo</stereo>
-      
-    
-    </audio>
-    
-  
-  </programme>
-  
-  
-  <programme start="20261218170000 +0000" stop="20261218180000 +0000" channel="TRACE_IVOIRE">
-    
-    
-    <prod_key_test/>
-    
-    
-    <title lang="EN">HITS &amp; LYRICS </title>
-    
-    
-    <category lang="EN"/>
-    
-    
-    <desc lang="EN">Sing along to your favorite hits! It’s Ivorian karaoke time.</desc>
-    
-    
-    <title lang="FR">HITS &amp; LYRICS </title>
-    
-    
-    <category lang="FR"/>
-    
-    
-    <desc lang="FR">Chante avec nous tes hits préférés ! Place au karaoké ivoirien dans HITS &amp; LYRICS.</desc>
-    
-    
-    <title lang="PT">HITS &amp; LYRICS </title>
-    
-    
-    <category lang="PT"/>
-    
-    
-    <desc lang="PT">Cante com a gente seus hits favoritos! É hora do karaokê marfinense no HITS &amp; LYRICS.</desc>
-    
-    
-    <icon src="https://filesapp.trace.tv/test/files/images/source/Trace_TV_Logo_w_1280_h_329.png" width="1920" height="1080"/>
-    
-    
-    <language/>
-    
-    
-    <date>20261230</date>
-    
-    
-    <length units="minutes">3600</length>
-    
-    
-    <episode-num system="508">508</episode-num>
-    
-    
-    <episode-num system="assetID">HITS &amp; LYRICS </episode-num>
-    
-    
-    <credits/>
-    
-    
-    <video>
-      
-      
-      <present>yes</present>
-      
-      
-      <colour>yes</colour>
-      
-      
-      <quality>1920x1024</quality>
-      
-    
-    </video>
-    
-    
-    <rating/>
-    
-    
-    <audio>
-      
-      
-      <present>yes</present>
-      
-      
-      <stereo>stereo</stereo>
-      
-    
-    </audio>
-    
-  
-  </programme>
-  
-  
-  <programme start="20261218180000 +0000" stop="20261218220000 +0000" channel="TRACE_IVOIRE">
-    
-    
-    <prod_key_test/>
-    
-    
-    <title lang="EN">ON DURE PAS AU CHAMPS</title>
-    
-    
-    <category lang="EN"/>
-    
-    
-    <desc lang="EN">Kick off your weekend with festive beats!</desc>
-    
-    
-    <title lang="FR">ON DURE PAS AU CHAMPS</title>
-    
-    
-    <category lang="FR"/>
-    
-    
-    <desc lang="FR">ON DURE PAS AU CHAMPS, on démarre le week-end musicalement!</desc>
-    
-    
-    <title lang="PT">ON DURE PAS AU CHAMPS</title>
-    
-    
-    <category lang="PT"/>
-    
-    
-    <desc lang="PT">Comece o fim de semana com música boa!</desc>
-    
-    
-    <icon src="https://filesapp.trace.tv/test/files/images/source/Trace_TV_Logo_w_1280_h_329.png" width="1920" height="1080"/>
-    
-    
-    <language/>
-    
-    
-    <date>20261230</date>
-    
-    
-    <length units="minutes">14400</length>
-    
-    
-    <episode-num system="68">68</episode-num>
-    
-    
-    <episode-num system="assetID">ON DURE PAS AU CHAMPS</episode-num>
-    
-    
-    <credits/>
-    
-    
-    <video>
-      
-      
-      <present>yes</present>
-      
-      
-      <colour>yes</colour>
-      
-      
-      <quality>1920x1024</quality>
-      
-    
-    </video>
-    
-    
-    <rating/>
-    
-    
-    <audio>
-      
-      
-      <present>yes</present>
-      
-      
-      <stereo>stereo</stereo>
-      
-    
-    </audio>
-    
-  
-  </programme>
-  
-  
-  <programme start="20261218220000 +0000" stop="20261218230000 +0000" channel="TRACE_IVOIRE">
-    
-    
-    <prod_key_test/>
-    
-    
-    <title lang="EN">RAP IVOIRE</title>
-    
-    
-    <category lang="EN"/>
-    
-    
-    <desc lang="EN">TRACE spotlights the best of Ivorian rap, from classics to fresh hits</desc>
-    
-    
-    <title lang="FR">RAP IVOIRE</title>
-    
-    
-    <category lang="FR"/>
-    
-    
-    <desc lang="FR">TRACE met en lumière le meilleur du rap ivoirien, entre classiques, new wave et pépites du moment.</desc>
-    
-    
-    <title lang="PT">RAP IVOIRE</title>
-    
-    
-    <category lang="PT"/>
-    
-    
-    <desc lang="PT">TRACE destaca o melhor do rap marfinense, entre clássicos, nova geração e pérolas do momento.</desc>
-    
-    
-    <icon src="https://filesapp.trace.tv/test/files/images/source/Trace_TV_Logo_w_1280_h_329.png" width="1920" height="1080"/>
-    
-    
-    <language/>
-    
-    
-    <date>20261230</date>
-    
-    
-    <length units="minutes">3600</length>
-    
-    
-    <episode-num system="207">207</episode-num>
-    
-    
-    <episode-num system="assetID">RAP IVOIRE </episode-num>
-    
-    
-    <credits/>
-    
-    
-    <video>
-      
-      
-      <present>yes</present>
-      
-      
-      <colour>yes</colour>
-      
-      
-      <quality>1920x1024</quality>
-      
-    
-    </video>
-    
-    
-    <rating/>
-    
-    
-    <audio>
-      
-      
-      <present>yes</present>
-      
-      
-      <stereo>stereo</stereo>
-      
-    
-    </audio>
-    
-  
-  </programme>
-  
-  
-  <programme start="20261218230000 +0000" stop="20261219000000 +0000" channel="TRACE_IVOIRE">
-    
-    
-    <prod_key_test/>
-    
-    
-    <title lang="EN">HIT 10 </title>
-    
-    
-    <category lang="EN"/>
-    
-    
-    <desc lang="EN">The 10 hottest Ivorian hits of the week.</desc>
-    
-    
-    <title lang="FR">HIT 10 </title>
-    
-    
-    <category lang="FR"/>
-    
-    
-    <desc lang="FR">Chaque semaine, retrouvez les 10 meilleurs titres ivoiriens sur TRACE IVOIRE</desc>
-    
-    
-    <title lang="PT">HIT 10 </title>
-    
-    
-    <category lang="PT"/>
-    
-    
-    <desc lang="PT">Toda semana, os 10 melhores hits marfinenses na TRACE IVOIRE.</desc>
-    
-    
-    <icon src="https://filesapp.trace.tv/test/files/images/source/Trace_TV_Logo_w_1280_h_329.png" width="1920" height="1080"/>
-    
-    
-    <language/>
-    
-    
-    <date>20261230</date>
-    
-    
-    <length units="minutes">3600</length>
-    
-    
-    <episode-num system="1869">1869</episode-num>
-    
-    
-    <episode-num system="assetID">HIT 10 </episode-num>
-    
-    
-    <credits/>
-    
-    
-    <video>
-      
-      
-      <present>yes</present>
-      
-      
-      <colour>yes</colour>
-      
-      
-      <quality>1920x1024</quality>
-      
-    
-    </video>
-    
-    
-    <rating/>
-    
-    
-    <audio>
-      
-      
-      <present>yes</present>
-      
-      
-      <stereo>stereo</stereo>
-      
-    
-    </audio>
-    
-  
-  </programme>
-  
-  
-  <programme start="20261219000000 +0000" stop="20261219040000 +0000" channel="TRACE_IVOIRE">
+  <programme start="20261219000000 +0000" stop="20261219010033 +0000" channel="TRACE_IVOIRE">
     
     
     <prod_key_test/>
@@ -1455,10 +232,10 @@ Vous avez une insomnie ? Ou vous voulez passer la nuit en musique ? Restez skotc
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
-    <length units="minutes">14400</length>
+    <length units="minutes">3633.7</length>
     
     
     <episode-num system="144">144</episode-num>
@@ -1503,97 +280,7 @@ Vous avez une insomnie ? Ou vous voulez passer la nuit en musique ? Restez skotc
   </programme>
   
   
-  <programme start="20261219040000 +0000" stop="20261219060000 +0000" channel="TRACE_IVOIRE">
-    
-    
-    <prod_key_test/>
-    
-    
-    <title lang="EN">DU MATIN</title>
-    
-    
-    <category lang="EN"/>
-    
-    
-    <desc lang="EN">Morning team here to boost your day with powerful hits.</desc>
-    
-    
-    <title lang="FR">DU MATIN</title>
-    
-    
-    <category lang="FR"/>
-    
-    
-    <desc lang="FR">La team matinale, nous sommes là pour vous booster au réveil avec une séléction des titres les plus tonitruands.</desc>
-    
-    
-    <title lang="PT">DU MATIN</title>
-    
-    
-    <category lang="PT"/>
-    
-    
-    <desc lang="PT"> 
-  
-Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
-</desc>
-    
-    
-    <icon src="https://filesapp.trace.tv/test/files/images/source/Trace_TV_Logo_w_1280_h_329.png" width="1920" height="1080"/>
-    
-    
-    <language/>
-    
-    
-    <date>20261230</date>
-    
-    
-    <length units="minutes">7200</length>
-    
-    
-    <episode-num system="740">740</episode-num>
-    
-    
-    <episode-num system="assetID">DU MATIN ! </episode-num>
-    
-    
-    <credits/>
-    
-    
-    <video>
-      
-      
-      <present>yes</present>
-      
-      
-      <colour>yes</colour>
-      
-      
-      <quality>1920x1024</quality>
-      
-    
-    </video>
-    
-    
-    <rating/>
-    
-    
-    <audio>
-      
-      
-      <present>yes</present>
-      
-      
-      <stereo>stereo</stereo>
-      
-    
-    </audio>
-    
-  
-  </programme>
-  
-  
-  <programme start="20261219060000 +0000" stop="20261219080000 +0000" channel="TRACE_IVOIRE">
+  <programme start="20261219060013 +0000" stop="20261219080017 +0000" channel="TRACE_IVOIRE">
     
     
     <prod_key_test/>
@@ -1632,10 +319,10 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
-    <length units="minutes">7200</length>
+    <length units="minutes">7204.2</length>
     
     
     <episode-num system="735">735</episode-num>
@@ -1680,94 +367,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
   </programme>
   
   
-  <programme start="20261219080000 +0000" stop="20261219090000 +0000" channel="TRACE_IVOIRE">
-    
-    
-    <prod_key_test/>
-    
-    
-    <title lang="EN">HIT 10 </title>
-    
-    
-    <category lang="EN"/>
-    
-    
-    <desc lang="EN">The 10 hottest Ivorian hits of the week.</desc>
-    
-    
-    <title lang="FR">HIT 10 </title>
-    
-    
-    <category lang="FR"/>
-    
-    
-    <desc lang="FR">Chaque semaine, retrouvez les 10 meilleurs titres ivoiriens sur TRACE IVOIRE</desc>
-    
-    
-    <title lang="PT">HIT 10 </title>
-    
-    
-    <category lang="PT"/>
-    
-    
-    <desc lang="PT">Toda semana, os 10 melhores hits marfinenses na TRACE IVOIRE.</desc>
-    
-    
-    <icon src="https://filesapp.trace.tv/test/files/images/source/Trace_TV_Logo_w_1280_h_329.png" width="1920" height="1080"/>
-    
-    
-    <language/>
-    
-    
-    <date>20261230</date>
-    
-    
-    <length units="minutes">3600</length>
-    
-    
-    <episode-num system="1870">1870</episode-num>
-    
-    
-    <episode-num system="assetID">HIT 10 </episode-num>
-    
-    
-    <credits/>
-    
-    
-    <video>
-      
-      
-      <present>yes</present>
-      
-      
-      <colour>yes</colour>
-      
-      
-      <quality>1920x1024</quality>
-      
-    
-    </video>
-    
-    
-    <rating/>
-    
-    
-    <audio>
-      
-      
-      <present>yes</present>
-      
-      
-      <stereo>stereo</stereo>
-      
-    
-    </audio>
-    
-  
-  </programme>
-  
-  
-  <programme start="20261219090000 +0000" stop="20261219100000 +0000" channel="TRACE_IVOIRE">
+  <programme start="20261219090006 +0000" stop="20261219100027 +0000" channel="TRACE_IVOIRE">
     
     
     <prod_key_test/>
@@ -1806,10 +406,10 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
-    <length units="minutes">3600</length>
+    <length units="minutes">3620.4</length>
     
     
     <episode-num system="189">189</episode-num>
@@ -1854,7 +454,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
   </programme>
   
   
-  <programme start="20261219100000 +0000" stop="20261219120000 +0000" channel="TRACE_IVOIRE">
+  <programme start="20261219100027 +0000" stop="20261219113738 +0000" channel="TRACE_IVOIRE">
     
     
     <prod_key_test/>
@@ -1893,451 +493,16 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
-    <length units="minutes">7200</length>
+    <length units="minutes">5830.9</length>
     
     
     <episode-num system="333">333</episode-num>
     
     
     <episode-num system="assetID">HIT 30</episode-num>
-    
-    
-    <credits/>
-    
-    
-    <video>
-      
-      
-      <present>yes</present>
-      
-      
-      <colour>yes</colour>
-      
-      
-      <quality>1920x1024</quality>
-      
-    
-    </video>
-    
-    
-    <rating/>
-    
-    
-    <audio>
-      
-      
-      <present>yes</present>
-      
-      
-      <stereo>stereo</stereo>
-      
-    
-    </audio>
-    
-  
-  </programme>
-  
-  
-  <programme start="20261219120000 +0000" stop="20261219160000 +0000" channel="TRACE_IVOIRE">
-    
-    
-    <prod_key_test/>
-    
-    
-    <title lang="EN">ON SENJAILLE</title>
-    
-    
-    <category lang="EN"/>
-    
-    
-    <desc lang="EN">The must-have weekend playlist for a perfect vibe.</desc>
-    
-    
-    <title lang="FR">ON SENJAILLE</title>
-    
-    
-    <category lang="FR"/>
-    
-    
-    <desc lang="FR">ON S’ENJAILLE ! te propose la meilleure sélection pour vivre un week-end au top</desc>
-    
-    
-    <title lang="PT">ON SENJAILLE</title>
-    
-    
-    <category lang="PT"/>
-    
-    
-    <desc lang="PT">A melhor seleção para curtir o fim de semana no auge!</desc>
-    
-    
-    <icon src="https://filesapp.trace.tv/test/files/images/source/Trace_TV_Logo_w_1280_h_329.png" width="1920" height="1080"/>
-    
-    
-    <language/>
-    
-    
-    <date>20261230</date>
-    
-    
-    <length units="minutes">14400</length>
-    
-    
-    <episode-num system="40">40</episode-num>
-    
-    
-    <episode-num system="assetID">ON S'ENJAILLE</episode-num>
-    
-    
-    <credits/>
-    
-    
-    <video>
-      
-      
-      <present>yes</present>
-      
-      
-      <colour>yes</colour>
-      
-      
-      <quality>1920x1024</quality>
-      
-    
-    </video>
-    
-    
-    <rating/>
-    
-    
-    <audio>
-      
-      
-      <present>yes</present>
-      
-      
-      <stereo>stereo</stereo>
-      
-    
-    </audio>
-    
-  
-  </programme>
-  
-  
-  <programme start="20261219160000 +0000" stop="20261219170000 +0000" channel="TRACE_IVOIRE">
-    
-    
-    <prod_key_test/>
-    
-    
-    <title lang="EN">HIT 10 </title>
-    
-    
-    <category lang="EN"/>
-    
-    
-    <desc lang="EN">The 10 hottest Ivorian hits of the week.</desc>
-    
-    
-    <title lang="FR">HIT 10 </title>
-    
-    
-    <category lang="FR"/>
-    
-    
-    <desc lang="FR">Chaque semaine, retrouvez les 10 meilleurs titres ivoiriens sur TRACE IVOIRE</desc>
-    
-    
-    <title lang="PT">HIT 10 </title>
-    
-    
-    <category lang="PT"/>
-    
-    
-    <desc lang="PT">Toda semana, os 10 melhores hits marfinenses na TRACE IVOIRE.</desc>
-    
-    
-    <icon src="https://filesapp.trace.tv/test/files/images/source/Trace_TV_Logo_w_1280_h_329.png" width="1920" height="1080"/>
-    
-    
-    <language/>
-    
-    
-    <date>20261230</date>
-    
-    
-    <length units="minutes">3600</length>
-    
-    
-    <episode-num system="1871">1871</episode-num>
-    
-    
-    <episode-num system="assetID">HIT 10 </episode-num>
-    
-    
-    <credits/>
-    
-    
-    <video>
-      
-      
-      <present>yes</present>
-      
-      
-      <colour>yes</colour>
-      
-      
-      <quality>1920x1024</quality>
-      
-    
-    </video>
-    
-    
-    <rating/>
-    
-    
-    <audio>
-      
-      
-      <present>yes</present>
-      
-      
-      <stereo>stereo</stereo>
-      
-    
-    </audio>
-    
-  
-  </programme>
-  
-  
-  <programme start="20261219170000 +0000" stop="20261219180000 +0000" channel="TRACE_IVOIRE">
-    
-    
-    <prod_key_test/>
-    
-    
-    <title lang="EN">SAGACITÉ </title>
-    
-    
-    <category lang="EN"/>
-    
-    
-    <desc lang="EN">Pure coupé-décalé energy! SAGACITÉ brings Ivorian party vibes to the max.</desc>
-    
-    
-    <title lang="FR">SAGACITÉ </title>
-    
-    
-    <category lang="FR"/>
-    
-    
-    <desc lang="FR">Du coupé-décalé en rafale ! SAGACITÉ, c’est l’esprit festif ivoirien à son sommet, seulement sur TRACE IVOIRE.</desc>
-    
-    
-    <title lang="PT">SAGACITÉ </title>
-    
-    
-    <category lang="PT"/>
-    
-    
-    <desc lang="PT">Muito coupé-décalé! SAGACITÉ é o espírito festivo marfinense no seu auge, só na TRACE IVOIRE.</desc>
-    
-    
-    <icon src="https://filesapp.trace.tv/test/files/images/source/Trace_TV_Logo_w_1280_h_329.png" width="1920" height="1080"/>
-    
-    
-    <language/>
-    
-    
-    <date>20261230</date>
-    
-    
-    <length units="minutes">3600</length>
-    
-    
-    <episode-num system="340">340</episode-num>
-    
-    
-    <episode-num system="assetID">SAGACITÉ </episode-num>
-    
-    
-    <credits/>
-    
-    
-    <video>
-      
-      
-      <present>yes</present>
-      
-      
-      <colour>yes</colour>
-      
-      
-      <quality>1920x1024</quality>
-      
-    
-    </video>
-    
-    
-    <rating/>
-    
-    
-    <audio>
-      
-      
-      <present>yes</present>
-      
-      
-      <stereo>stereo</stereo>
-      
-    
-    </audio>
-    
-  
-  </programme>
-  
-  
-  <programme start="20261219180000 +0000" stop="20261219230000 +0000" channel="TRACE_IVOIRE">
-    
-    
-    <prod_key_test/>
-    
-    
-    <title lang="EN">ON SENJAILLE</title>
-    
-    
-    <category lang="EN"/>
-    
-    
-    <desc lang="EN">The must-have weekend playlist for a perfect vibe.</desc>
-    
-    
-    <title lang="FR">ON SENJAILLE</title>
-    
-    
-    <category lang="FR"/>
-    
-    
-    <desc lang="FR">ON S’ENJAILLE ! te propose la meilleure sélection pour vivre un week-end au top</desc>
-    
-    
-    <title lang="PT">ON SENJAILLE</title>
-    
-    
-    <category lang="PT"/>
-    
-    
-    <desc lang="PT">A melhor seleção para curtir o fim de semana no auge!</desc>
-    
-    
-    <icon src="https://filesapp.trace.tv/test/files/images/source/Trace_TV_Logo_w_1280_h_329.png" width="1920" height="1080"/>
-    
-    
-    <language/>
-    
-    
-    <date>20261230</date>
-    
-    
-    <length units="minutes">18000</length>
-    
-    
-    <episode-num system="69">69</episode-num>
-    
-    
-    <episode-num system="assetID">ON S'ENJAILLE</episode-num>
-    
-    
-    <credits/>
-    
-    
-    <video>
-      
-      
-      <present>yes</present>
-      
-      
-      <colour>yes</colour>
-      
-      
-      <quality>1920x1024</quality>
-      
-    
-    </video>
-    
-    
-    <rating/>
-    
-    
-    <audio>
-      
-      
-      <present>yes</present>
-      
-      
-      <stereo>stereo</stereo>
-      
-    
-    </audio>
-    
-  
-  </programme>
-  
-  
-  <programme start="20261219230000 +0000" stop="20261220000000 +0000" channel="TRACE_IVOIRE">
-    
-    
-    <prod_key_test/>
-    
-    
-    <title lang="EN">HIT 10 </title>
-    
-    
-    <category lang="EN"/>
-    
-    
-    <desc lang="EN">The 10 hottest Ivorian hits of the week.</desc>
-    
-    
-    <title lang="FR">HIT 10 </title>
-    
-    
-    <category lang="FR"/>
-    
-    
-    <desc lang="FR">Chaque semaine, retrouvez les 10 meilleurs titres ivoiriens sur TRACE IVOIRE</desc>
-    
-    
-    <title lang="PT">HIT 10 </title>
-    
-    
-    <category lang="PT"/>
-    
-    
-    <desc lang="PT">Toda semana, os 10 melhores hits marfinenses na TRACE IVOIRE.</desc>
-    
-    
-    <icon src="https://filesapp.trace.tv/test/files/images/source/Trace_TV_Logo_w_1280_h_329.png" width="1920" height="1080"/>
-    
-    
-    <language/>
-    
-    
-    <date>20261230</date>
-    
-    
-    <length units="minutes">3600</length>
-    
-    
-    <episode-num system="1872">1872</episode-num>
-    
-    
-    <episode-num system="assetID">HIT 10 </episode-num>
     
     
     <credits/>
@@ -2417,7 +582,7 @@ Vous avez une insomnie ? Ou vous voulez passer la nuit en musique ? Restez skotc
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -2504,7 +669,7 @@ Vous avez une insomnie ? Ou vous voulez passer la nuit en musique ? Restez skotc
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -2591,7 +756,7 @@ Vous avez une insomnie ? Ou vous voulez passer la nuit en musique ? Restez skotc
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">7200</length>
@@ -2681,7 +846,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">7200</length>
@@ -2768,7 +933,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">7200</length>
@@ -2855,7 +1020,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -2942,7 +1107,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">10800</length>
@@ -3029,7 +1194,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">10800</length>
@@ -3116,7 +1281,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -3203,7 +1368,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -3290,7 +1455,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">21600</length>
@@ -3377,7 +1542,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -3464,7 +1629,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">7200</length>
@@ -3551,7 +1716,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">7200</length>
@@ -3641,7 +1806,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">7200</length>
@@ -3728,7 +1893,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">7200</length>
@@ -3815,7 +1980,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -3902,7 +2067,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">7200</length>
@@ -3989,7 +2154,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -4076,7 +2241,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">14400</length>
@@ -4163,7 +2328,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -4250,7 +2415,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -4337,7 +2502,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">18000</length>
@@ -4424,7 +2589,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -4513,7 +2678,7 @@ Vous avez une insomnie ? Ou vous voulez passer la nuit en musique ? Restez skotc
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">14400</length>
@@ -4603,7 +2768,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">7200</length>
@@ -4690,7 +2855,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">7200</length>
@@ -4777,7 +2942,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -4864,7 +3029,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">10800</length>
@@ -4951,7 +3116,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">7200</length>
@@ -5038,7 +3203,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">7200</length>
@@ -5125,7 +3290,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -5212,7 +3377,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -5299,7 +3464,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">18000</length>
@@ -5386,7 +3551,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -5473,7 +3638,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">7200</length>
@@ -5560,7 +3725,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -5647,7 +3812,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -5737,7 +3902,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">7200</length>
@@ -5824,7 +3989,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">7200</length>
@@ -5911,7 +4076,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -5998,7 +4163,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">25200</length>
@@ -6085,7 +4250,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -6172,7 +4337,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -6259,7 +4424,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">14400</length>
@@ -6346,7 +4511,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -6433,7 +4598,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -6520,7 +4685,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">7200</length>
@@ -6607,7 +4772,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">7200</length>
@@ -6697,7 +4862,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">7200</length>
@@ -6784,7 +4949,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">7200</length>
@@ -6871,7 +5036,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -6958,7 +5123,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -7045,7 +5210,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -7132,7 +5297,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">10800</length>
@@ -7219,7 +5384,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -7306,7 +5471,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -7393,7 +5558,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -7480,7 +5645,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -7567,7 +5732,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">18000</length>
@@ -7654,7 +5819,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -7743,7 +5908,7 @@ Vous avez une insomnie ? Ou vous voulez passer la nuit en musique ? Restez skotc
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">14400</length>
@@ -7833,7 +5998,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">7200</length>
@@ -7920,7 +6085,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">7200</length>
@@ -8007,7 +6172,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -8094,7 +6259,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">10800</length>
@@ -8181,7 +6346,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -8268,7 +6433,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -8355,7 +6520,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">7200</length>
@@ -8442,7 +6607,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -8529,7 +6694,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -8616,7 +6781,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">14400</length>
@@ -8703,7 +6868,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -8790,7 +6955,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -8879,7 +7044,7 @@ Vous avez une insomnie ? Ou vous voulez passer la nuit en musique ? Restez skotc
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">14400</length>
@@ -8969,7 +7134,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">7200</length>
@@ -9056,7 +7221,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">7200</length>
@@ -9143,7 +7308,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -9230,7 +7395,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -9317,7 +7482,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">7200</length>
@@ -9404,7 +7569,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">14400</length>
@@ -9491,7 +7656,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -9578,7 +7743,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -9665,7 +7830,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">18000</length>
@@ -9752,7 +7917,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -9841,7 +8006,7 @@ Vous avez une insomnie ? Ou vous voulez passer la nuit en musique ? Restez skotc
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -9928,7 +8093,7 @@ Vous avez une insomnie ? Ou vous voulez passer la nuit en musique ? Restez skotc
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -10015,7 +8180,7 @@ Vous avez une insomnie ? Ou vous voulez passer la nuit en musique ? Restez skotc
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">7200</length>
@@ -10105,7 +8270,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">7200</length>
@@ -10192,7 +8357,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">7200</length>
@@ -10279,7 +8444,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -10366,7 +8531,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">10800</length>
@@ -10453,7 +8618,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">10800</length>
@@ -10540,7 +8705,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -10627,7 +8792,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -10714,7 +8879,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">21600</length>
@@ -10801,7 +8966,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -10888,7 +9053,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">7200</length>
@@ -10975,7 +9140,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">7200</length>
@@ -11065,7 +9230,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">7200</length>
@@ -11152,7 +9317,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">7200</length>
@@ -11239,7 +9404,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -11326,7 +9491,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">7200</length>
@@ -11413,7 +9578,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -11500,7 +9665,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">14400</length>
@@ -11587,7 +9752,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -11674,7 +9839,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -11761,7 +9926,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">18000</length>
@@ -11848,7 +10013,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -11937,7 +10102,7 @@ Vous avez une insomnie ? Ou vous voulez passer la nuit en musique ? Restez skotc
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">14400</length>
@@ -12027,7 +10192,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">7200</length>
@@ -12114,7 +10279,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">7200</length>
@@ -12201,7 +10366,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -12288,7 +10453,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">10800</length>
@@ -12375,7 +10540,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">7200</length>
@@ -12462,7 +10627,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">7200</length>
@@ -12549,7 +10714,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -12636,7 +10801,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -12723,7 +10888,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">18000</length>
@@ -12810,7 +10975,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -12897,7 +11062,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">7200</length>
@@ -12984,7 +11149,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -13071,7 +11236,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -13161,7 +11326,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">7200</length>
@@ -13248,7 +11413,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">7200</length>
@@ -13335,7 +11500,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -13422,7 +11587,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">25200</length>
@@ -13509,7 +11674,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -13596,7 +11761,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -13683,7 +11848,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">14400</length>
@@ -13770,7 +11935,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -13857,13 +12022,1234 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
     
     
     <episode-num system="1905">1905</episode-num>
+    
+    
+    <episode-num system="assetID">HIT 10 </episode-num>
+    
+    
+    <credits/>
+    
+    
+    <video>
+      
+      
+      <present>yes</present>
+      
+      
+      <colour>yes</colour>
+      
+      
+      <quality>1920x1024</quality>
+      
+    
+    </video>
+    
+    
+    <rating/>
+    
+    
+    <audio>
+      
+      
+      <present>yes</present>
+      
+      
+      <stereo>stereo</stereo>
+      
+    
+    </audio>
+    
+  
+  </programme>
+  
+  
+  <programme start="20261231000000 +0000" stop="20261231020000 +0000" channel="TRACE_IVOIRE">
+    
+    
+    <prod_key_test/>
+    
+    
+    <title lang="EN">HIT 30</title>
+    
+    
+    <category lang="EN"/>
+    
+    
+    <desc lang="EN">The 30 biggest Ivorian hits every week.</desc>
+    
+    
+    <title lang="FR">HIT 30</title>
+    
+    
+    <category lang="FR"/>
+    
+    
+    <desc lang="FR">Chaque semaine, retrouvez les 30 meilleurs titres ivoiriens sur TRACE IVOIRE.</desc>
+    
+    
+    <title lang="PT">HIT 30</title>
+    
+    
+    <category lang="PT"/>
+    
+    
+    <desc lang="PT">Toda semana, os 30 melhores hits marfinenses na TRACE IVOIRE.</desc>
+    
+    
+    <icon src="https://filesapp.trace.tv/test/files/images/source/Trace_TV_Logo_w_1280_h_329.png" width="1920" height="1080"/>
+    
+    
+    <language/>
+    
+    
+    <date>20261231</date>
+    
+    
+    <length units="minutes">7200</length>
+    
+    
+    <episode-num system="343">343</episode-num>
+    
+    
+    <episode-num system="assetID">HIT 30</episode-num>
+    
+    
+    <credits/>
+    
+    
+    <video>
+      
+      
+      <present>yes</present>
+      
+      
+      <colour>yes</colour>
+      
+      
+      <quality>1920x1024</quality>
+      
+    
+    </video>
+    
+    
+    <rating/>
+    
+    
+    <audio>
+      
+      
+      <present>yes</present>
+      
+      
+      <stereo>stereo</stereo>
+      
+    
+    </audio>
+    
+  
+  </programme>
+  
+  
+  <programme start="20261231020000 +0000" stop="20261231040000 +0000" channel="TRACE_IVOIRE">
+    
+    
+    <prod_key_test/>
+    
+    
+    <title lang="EN">LA NUIT C'EST LA NUIT </title>
+    
+    
+    <category lang="EN"/>
+    
+    
+    <desc lang="EN">Sleepless? Stay tuned for all-night music vibes.</desc>
+    
+    
+    <title lang="FR">LA NUIT CEST LA NUIT </title>
+    
+    
+    <category lang="FR"/>
+    
+    
+    <desc lang="FR">Vous avez une insomnie ? Ou vous voulez passer la nuit en musique ? Restez skotchez sur Trace ivoire car; LA NUIT C'EST LA NUIT, tous les chats sont gris</desc>
+    
+    
+    <title lang="PT">LA NUIT C'EST LA NUIT </title>
+    
+    
+    <category lang="PT"/>
+    
+    
+    <desc lang="PT">Insônia? Quer passar a noite na música? Fique ligado na TRACE IVOIRE: LA NUIT C’EST LA NUIT!</desc>
+    
+    
+    <icon src="https://filesapp.trace.tv/test/files/images/source/Trace_TV_Logo_w_1280_h_329.png" width="1920" height="1080"/>
+    
+    
+    <language/>
+    
+    
+    <date>20261231</date>
+    
+    
+    <length units="minutes">7200</length>
+    
+    
+    <episode-num system="348">348</episode-num>
+    
+    
+    <episode-num system="assetID">LA NUIT C'EST LA NUIT</episode-num>
+    
+    
+    <credits/>
+    
+    
+    <video>
+      
+      
+      <present>yes</present>
+      
+      
+      <colour>yes</colour>
+      
+      
+      <quality>1920x1024</quality>
+      
+    
+    </video>
+    
+    
+    <rating/>
+    
+    
+    <audio>
+      
+      
+      <present>yes</present>
+      
+      
+      <stereo>stereo</stereo>
+      
+    
+    </audio>
+    
+  
+  </programme>
+  
+  
+  <programme start="20261231040000 +0000" stop="20261231060000 +0000" channel="TRACE_IVOIRE">
+    
+    
+    <prod_key_test/>
+    
+    
+    <title lang="EN">DU MATIN</title>
+    
+    
+    <category lang="EN"/>
+    
+    
+    <desc lang="EN">Morning team here to boost your day with powerful hits.</desc>
+    
+    
+    <title lang="FR">DU MATIN</title>
+    
+    
+    <category lang="FR"/>
+    
+    
+    <desc lang="FR">La team matinale, nous sommes là pour vous booster au réveil avec une séléction des titres les plus tonitruands.</desc>
+    
+    
+    <title lang="PT">DU MATIN</title>
+    
+    
+    <category lang="PT"/>
+    
+    
+    <desc lang="PT"> 
+  
+Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
+</desc>
+    
+    
+    <icon src="https://filesapp.trace.tv/test/files/images/source/Trace_TV_Logo_w_1280_h_329.png" width="1920" height="1080"/>
+    
+    
+    <language/>
+    
+    
+    <date>20261231</date>
+    
+    
+    <length units="minutes">7200</length>
+    
+    
+    <episode-num system="752">752</episode-num>
+    
+    
+    <episode-num system="assetID">DU MATIN ! </episode-num>
+    
+    
+    <credits/>
+    
+    
+    <video>
+      
+      
+      <present>yes</present>
+      
+      
+      <colour>yes</colour>
+      
+      
+      <quality>1920x1024</quality>
+      
+    
+    </video>
+    
+    
+    <rating/>
+    
+    
+    <audio>
+      
+      
+      <present>yes</present>
+      
+      
+      <stereo>stereo</stereo>
+      
+    
+    </audio>
+    
+  
+  </programme>
+  
+  
+  <programme start="20261231060000 +0000" stop="20261231080000 +0000" channel="TRACE_IVOIRE">
+    
+    
+    <prod_key_test/>
+    
+    
+    <title lang="EN">GOOD MORNING</title>
+    
+    
+    <category lang="EN"/>
+    
+    
+    <desc lang="EN">Music to start the morning right and set the tone for the day.</desc>
+    
+    
+    <title lang="FR">GOOD MORNING</title>
+    
+    
+    <category lang="FR"/>
+    
+    
+    <desc lang="FR">De la musique pour bien commencer la matinée et se réchauffer pour le reste de la journée.</desc>
+    
+    
+    <title lang="PT">GOOD MORNING</title>
+    
+    
+    <category lang="PT"/>
+    
+    
+    <desc lang="PT">Música para começar a manhã com energia e aquecer para o resto do dia.</desc>
+    
+    
+    <icon src="https://filesapp.trace.tv/test/files/images/source/Trace_TV_Logo_w_1280_h_329.png" width="1920" height="1080"/>
+    
+    
+    <language/>
+    
+    
+    <date>20261231</date>
+    
+    
+    <length units="minutes">7200</length>
+    
+    
+    <episode-num system="747">747</episode-num>
+    
+    
+    <episode-num system="assetID">GOOD MORNING</episode-num>
+    
+    
+    <credits/>
+    
+    
+    <video>
+      
+      
+      <present>yes</present>
+      
+      
+      <colour>yes</colour>
+      
+      
+      <quality>1920x1024</quality>
+      
+    
+    </video>
+    
+    
+    <rating/>
+    
+    
+    <audio>
+      
+      
+      <present>yes</present>
+      
+      
+      <stereo>stereo</stereo>
+      
+    
+    </audio>
+    
+  
+  </programme>
+  
+  
+  <programme start="20261231080000 +0000" stop="20261231090000 +0000" channel="TRACE_IVOIRE">
+    
+    
+    <prod_key_test/>
+    
+    
+    <title lang="EN">HIT 10 </title>
+    
+    
+    <category lang="EN"/>
+    
+    
+    <desc lang="EN">The 10 hottest Ivorian hits of the week.</desc>
+    
+    
+    <title lang="FR">HIT 10 </title>
+    
+    
+    <category lang="FR"/>
+    
+    
+    <desc lang="FR">Chaque semaine, retrouvez les 10 meilleurs titres ivoiriens sur TRACE IVOIRE</desc>
+    
+    
+    <title lang="PT">HIT 10 </title>
+    
+    
+    <category lang="PT"/>
+    
+    
+    <desc lang="PT">Toda semana, os 10 melhores hits marfinenses na TRACE IVOIRE.</desc>
+    
+    
+    <icon src="https://filesapp.trace.tv/test/files/images/source/Trace_TV_Logo_w_1280_h_329.png" width="1920" height="1080"/>
+    
+    
+    <language/>
+    
+    
+    <date>20261231</date>
+    
+    
+    <length units="minutes">3600</length>
+    
+    
+    <episode-num system="1906">1906</episode-num>
+    
+    
+    <episode-num system="assetID">HIT 10 </episode-num>
+    
+    
+    <credits/>
+    
+    
+    <video>
+      
+      
+      <present>yes</present>
+      
+      
+      <colour>yes</colour>
+      
+      
+      <quality>1920x1024</quality>
+      
+    
+    </video>
+    
+    
+    <rating/>
+    
+    
+    <audio>
+      
+      
+      <present>yes</present>
+      
+      
+      <stereo>stereo</stereo>
+      
+    
+    </audio>
+    
+  
+  </programme>
+  
+  
+  <programme start="20261231090000 +0000" stop="20261231100000 +0000" channel="TRACE_IVOIRE">
+    
+    
+    <prod_key_test/>
+    
+    
+    <title lang="EN">OBV YE OH</title>
+    
+    
+    <category lang="EN"/>
+    
+    
+    <desc lang="EN">TRACE brings you the best Ivorian tracks, past and present.</desc>
+    
+    
+    <title lang="FR">OBV YE OH</title>
+    
+    
+    <category lang="FR"/>
+    
+    
+    <desc lang="FR">TRACE met en avant les meilleurs titres ivoiriens entre classiques et hits du moment. </desc>
+    
+    
+    <title lang="PT">OBV YE OH</title>
+    
+    
+    <category lang="PT"/>
+    
+    
+    <desc lang="PT">TRACE apresenta os melhores hits marfinenses, dos clássicos aos sucessos do momento.</desc>
+    
+    
+    <icon src="https://filesapp.trace.tv/test/files/images/source/Trace_TV_Logo_w_1280_h_329.png" width="1920" height="1080"/>
+    
+    
+    <language/>
+    
+    
+    <date>20261231</date>
+    
+    
+    <length units="minutes">3600</length>
+    
+    
+    <episode-num system="328">328</episode-num>
+    
+    
+    <episode-num system="assetID">OBV YE OH ! </episode-num>
+    
+    
+    <credits/>
+    
+    
+    <video>
+      
+      
+      <present>yes</present>
+      
+      
+      <colour>yes</colour>
+      
+      
+      <quality>1920x1024</quality>
+      
+    
+    </video>
+    
+    
+    <rating/>
+    
+    
+    <audio>
+      
+      
+      <present>yes</present>
+      
+      
+      <stereo>stereo</stereo>
+      
+    
+    </audio>
+    
+  
+  </programme>
+  
+  
+  <programme start="20261231100000 +0000" stop="20261231110000 +0000" channel="TRACE_IVOIRE">
+    
+    
+    <prod_key_test/>
+    
+    
+    <title lang="EN">SAGACITÉ </title>
+    
+    
+    <category lang="EN"/>
+    
+    
+    <desc lang="EN">Pure coupé-décalé energy! SAGACITÉ brings Ivorian party vibes to the max.</desc>
+    
+    
+    <title lang="FR">SAGACITÉ </title>
+    
+    
+    <category lang="FR"/>
+    
+    
+    <desc lang="FR">Du coupé-décalé en rafale ! SAGACITÉ, c’est l’esprit festif ivoirien à son sommet, seulement sur TRACE IVOIRE.</desc>
+    
+    
+    <title lang="PT">SAGACITÉ </title>
+    
+    
+    <category lang="PT"/>
+    
+    
+    <desc lang="PT">Muito coupé-décalé! SAGACITÉ é o espírito festivo marfinense no seu auge, só na TRACE IVOIRE.</desc>
+    
+    
+    <icon src="https://filesapp.trace.tv/test/files/images/source/Trace_TV_Logo_w_1280_h_329.png" width="1920" height="1080"/>
+    
+    
+    <language/>
+    
+    
+    <date>20261231</date>
+    
+    
+    <length units="minutes">3600</length>
+    
+    
+    <episode-num system="337">337</episode-num>
+    
+    
+    <episode-num system="assetID">SAGACITÉ </episode-num>
+    
+    
+    <credits/>
+    
+    
+    <video>
+      
+      
+      <present>yes</present>
+      
+      
+      <colour>yes</colour>
+      
+      
+      <quality>1920x1024</quality>
+      
+    
+    </video>
+    
+    
+    <rating/>
+    
+    
+    <audio>
+      
+      
+      <present>yes</present>
+      
+      
+      <stereo>stereo</stereo>
+      
+    
+    </audio>
+    
+  
+  </programme>
+  
+  
+  <programme start="20261231110000 +0000" stop="20261231140000 +0000" channel="TRACE_IVOIRE">
+    
+    
+    <prod_key_test/>
+    
+    
+    <title lang="EN">OBV YE OH</title>
+    
+    
+    <category lang="EN"/>
+    
+    
+    <desc lang="EN">TRACE brings you the best Ivorian tracks, past and present.</desc>
+    
+    
+    <title lang="FR">OBV YE OH</title>
+    
+    
+    <category lang="FR"/>
+    
+    
+    <desc lang="FR">TRACE met en avant les meilleurs titres ivoiriens entre classiques et hits du moment. </desc>
+    
+    
+    <title lang="PT">OBV YE OH</title>
+    
+    
+    <category lang="PT"/>
+    
+    
+    <desc lang="PT">TRACE apresenta os melhores hits marfinenses, dos clássicos aos sucessos do momento.</desc>
+    
+    
+    <icon src="https://filesapp.trace.tv/test/files/images/source/Trace_TV_Logo_w_1280_h_329.png" width="1920" height="1080"/>
+    
+    
+    <language/>
+    
+    
+    <date>20261231</date>
+    
+    
+    <length units="minutes">10800</length>
+    
+    
+    <episode-num system="171">171</episode-num>
+    
+    
+    <episode-num system="assetID">OBV YE OH ! </episode-num>
+    
+    
+    <credits/>
+    
+    
+    <video>
+      
+      
+      <present>yes</present>
+      
+      
+      <colour>yes</colour>
+      
+      
+      <quality>1920x1024</quality>
+      
+    
+    </video>
+    
+    
+    <rating/>
+    
+    
+    <audio>
+      
+      
+      <present>yes</present>
+      
+      
+      <stereo>stereo</stereo>
+      
+    
+    </audio>
+    
+  
+  </programme>
+  
+  
+  <programme start="20261231140000 +0000" stop="20261231150000 +0000" channel="TRACE_IVOIRE">
+    
+    
+    <prod_key_test/>
+    
+    
+    <title lang="EN">RAP IVOIRE</title>
+    
+    
+    <category lang="EN"/>
+    
+    
+    <desc lang="EN">TRACE spotlights the best of Ivorian rap, from classics to fresh hits</desc>
+    
+    
+    <title lang="FR">RAP IVOIRE</title>
+    
+    
+    <category lang="FR"/>
+    
+    
+    <desc lang="FR">TRACE met en lumière le meilleur du rap ivoirien, entre classiques, new wave et pépites du moment.</desc>
+    
+    
+    <title lang="PT">RAP IVOIRE</title>
+    
+    
+    <category lang="PT"/>
+    
+    
+    <desc lang="PT">TRACE destaca o melhor do rap marfinense, entre clássicos, nova geração e pérolas do momento.</desc>
+    
+    
+    <icon src="https://filesapp.trace.tv/test/files/images/source/Trace_TV_Logo_w_1280_h_329.png" width="1920" height="1080"/>
+    
+    
+    <language/>
+    
+    
+    <date>20261231</date>
+    
+    
+    <length units="minutes">3600</length>
+    
+    
+    <episode-num system="204">204</episode-num>
+    
+    
+    <episode-num system="assetID">RAP IVOIRE </episode-num>
+    
+    
+    <credits/>
+    
+    
+    <video>
+      
+      
+      <present>yes</present>
+      
+      
+      <colour>yes</colour>
+      
+      
+      <quality>1920x1024</quality>
+      
+    
+    </video>
+    
+    
+    <rating/>
+    
+    
+    <audio>
+      
+      
+      <present>yes</present>
+      
+      
+      <stereo>stereo</stereo>
+      
+    
+    </audio>
+    
+  
+  </programme>
+  
+  
+  <programme start="20261231150000 +0000" stop="20261231160000 +0000" channel="TRACE_IVOIRE">
+    
+    
+    <prod_key_test/>
+    
+    
+    <title lang="EN">OBV YE OH</title>
+    
+    
+    <category lang="EN"/>
+    
+    
+    <desc lang="EN">TRACE brings you the best Ivorian tracks, past and present.</desc>
+    
+    
+    <title lang="FR">OBV YE OH</title>
+    
+    
+    <category lang="FR"/>
+    
+    
+    <desc lang="FR">TRACE met en avant les meilleurs titres ivoiriens entre classiques et hits du moment. </desc>
+    
+    
+    <title lang="PT">OBV YE OH</title>
+    
+    
+    <category lang="PT"/>
+    
+    
+    <desc lang="PT">TRACE apresenta os melhores hits marfinenses, dos clássicos aos sucessos do momento.</desc>
+    
+    
+    <icon src="https://filesapp.trace.tv/test/files/images/source/Trace_TV_Logo_w_1280_h_329.png" width="1920" height="1080"/>
+    
+    
+    <language/>
+    
+    
+    <date>20261231</date>
+    
+    
+    <length units="minutes">3600</length>
+    
+    
+    <episode-num system="332">332</episode-num>
+    
+    
+    <episode-num system="assetID">OBV YE OH ! </episode-num>
+    
+    
+    <credits/>
+    
+    
+    <video>
+      
+      
+      <present>yes</present>
+      
+      
+      <colour>yes</colour>
+      
+      
+      <quality>1920x1024</quality>
+      
+    
+    </video>
+    
+    
+    <rating/>
+    
+    
+    <audio>
+      
+      
+      <present>yes</present>
+      
+      
+      <stereo>stereo</stereo>
+      
+    
+    </audio>
+    
+  
+  </programme>
+  
+  
+  <programme start="20261231160000 +0000" stop="20261231170000 +0000" channel="TRACE_IVOIRE">
+    
+    
+    <prod_key_test/>
+    
+    
+    <title lang="EN">HIT 10 </title>
+    
+    
+    <category lang="EN"/>
+    
+    
+    <desc lang="EN">The 10 hottest Ivorian hits of the week.</desc>
+    
+    
+    <title lang="FR">HIT 10 </title>
+    
+    
+    <category lang="FR"/>
+    
+    
+    <desc lang="FR">Chaque semaine, retrouvez les 10 meilleurs titres ivoiriens sur TRACE IVOIRE</desc>
+    
+    
+    <title lang="PT">HIT 10 </title>
+    
+    
+    <category lang="PT"/>
+    
+    
+    <desc lang="PT">Toda semana, os 10 melhores hits marfinenses na TRACE IVOIRE.</desc>
+    
+    
+    <icon src="https://filesapp.trace.tv/test/files/images/source/Trace_TV_Logo_w_1280_h_329.png" width="1920" height="1080"/>
+    
+    
+    <language/>
+    
+    
+    <date>20261231</date>
+    
+    
+    <length units="minutes">3600</length>
+    
+    
+    <episode-num system="1907">1907</episode-num>
+    
+    
+    <episode-num system="assetID">HIT 10 </episode-num>
+    
+    
+    <credits/>
+    
+    
+    <video>
+      
+      
+      <present>yes</present>
+      
+      
+      <colour>yes</colour>
+      
+      
+      <quality>1920x1024</quality>
+      
+    
+    </video>
+    
+    
+    <rating/>
+    
+    
+    <audio>
+      
+      
+      <present>yes</present>
+      
+      
+      <stereo>stereo</stereo>
+      
+    
+    </audio>
+    
+  
+  </programme>
+  
+  
+  <programme start="20261231170000 +0000" stop="20261231180000 +0000" channel="TRACE_IVOIRE">
+    
+    
+    <prod_key_test/>
+    
+    
+    <title lang="EN">HITS &amp; LYRICS </title>
+    
+    
+    <category lang="EN"/>
+    
+    
+    <desc lang="EN">Sing along to your favorite hits! It’s Ivorian karaoke time.</desc>
+    
+    
+    <title lang="FR">HITS &amp; LYRICS </title>
+    
+    
+    <category lang="FR"/>
+    
+    
+    <desc lang="FR">Chante avec nous tes hits préférés ! Place au karaoké ivoirien dans HITS &amp; LYRICS.</desc>
+    
+    
+    <title lang="PT">HITS &amp; LYRICS </title>
+    
+    
+    <category lang="PT"/>
+    
+    
+    <desc lang="PT">Cante com a gente seus hits favoritos! É hora do karaokê marfinense no HITS &amp; LYRICS.</desc>
+    
+    
+    <icon src="https://filesapp.trace.tv/test/files/images/source/Trace_TV_Logo_w_1280_h_329.png" width="1920" height="1080"/>
+    
+    
+    <language/>
+    
+    
+    <date>20261231</date>
+    
+    
+    <length units="minutes">3600</length>
+    
+    
+    <episode-num system="517">517</episode-num>
+    
+    
+    <episode-num system="assetID">HITS &amp; LYRICS </episode-num>
+    
+    
+    <credits/>
+    
+    
+    <video>
+      
+      
+      <present>yes</present>
+      
+      
+      <colour>yes</colour>
+      
+      
+      <quality>1920x1024</quality>
+      
+    
+    </video>
+    
+    
+    <rating/>
+    
+    
+    <audio>
+      
+      
+      <present>yes</present>
+      
+      
+      <stereo>stereo</stereo>
+      
+    
+    </audio>
+    
+  
+  </programme>
+  
+  
+  <programme start="20261231180000 +0000" stop="20261231230000 +0000" channel="TRACE_IVOIRE">
+    
+    
+    <prod_key_test/>
+    
+    
+    <title lang="EN">IVOIRE VIBES </title>
+    
+    
+    <category lang="EN"/>
+    
+    
+    <desc lang="EN">Let’s move to the rhythm of Côte d’Ivoire’s best hits.</desc>
+    
+    
+    <title lang="FR">IVOIRE VIBES </title>
+    
+    
+    <category lang="FR"/>
+    
+    
+    <desc lang="FR">Ivoire vibes, bougeons au rythme des meilleurs titres ivoiriens.</desc>
+    
+    
+    <title lang="PT">IVOIRE VIBES </title>
+    
+    
+    <category lang="PT"/>
+    
+    
+    <desc lang="PT">Ivoire Vibes — dance ao ritmo dos melhores sons marfinenses.</desc>
+    
+    
+    <icon src="https://filesapp.trace.tv/test/files/images/source/Trace_TV_Logo_w_1280_h_329.png" width="1920" height="1080"/>
+    
+    
+    <language/>
+    
+    
+    <date>20261231</date>
+    
+    
+    <length units="minutes">18000</length>
+    
+    
+    <episode-num system="218">218</episode-num>
+    
+    
+    <episode-num system="assetID">IVOIRE VIBES</episode-num>
+    
+    
+    <credits/>
+    
+    
+    <video>
+      
+      
+      <present>yes</present>
+      
+      
+      <colour>yes</colour>
+      
+      
+      <quality>1920x1024</quality>
+      
+    
+    </video>
+    
+    
+    <rating/>
+    
+    
+    <audio>
+      
+      
+      <present>yes</present>
+      
+      
+      <stereo>stereo</stereo>
+      
+    
+    </audio>
+    
+  
+  </programme>
+  
+  
+  <programme start="20261231230000 +0000" stop="20270101000000 +0000" channel="TRACE_IVOIRE">
+    
+    
+    <prod_key_test/>
+    
+    
+    <title lang="EN">HIT 10 </title>
+    
+    
+    <category lang="EN"/>
+    
+    
+    <desc lang="EN">The 10 hottest Ivorian hits of the week.</desc>
+    
+    
+    <title lang="FR">HIT 10 </title>
+    
+    
+    <category lang="FR"/>
+    
+    
+    <desc lang="FR">Chaque semaine, retrouvez les 10 meilleurs titres ivoiriens sur TRACE IVOIRE</desc>
+    
+    
+    <title lang="PT">HIT 10 </title>
+    
+    
+    <category lang="PT"/>
+    
+    
+    <desc lang="PT">Toda semana, os 10 melhores hits marfinenses na TRACE IVOIRE.</desc>
+    
+    
+    <icon src="https://filesapp.trace.tv/test/files/images/source/Trace_TV_Logo_w_1280_h_329.png" width="1920" height="1080"/>
+    
+    
+    <language/>
+    
+    
+    <date>20261231</date>
+    
+    
+    <length units="minutes">3600</length>
+    
+    
+    <episode-num system="1908">1908</episode-num>
     
     
     <episode-num system="assetID">HIT 10 </episode-num>
