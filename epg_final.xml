@@ -13905,1659 +13905,6 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
   </programme>
   
 
-  <programme start="20261216000000 +0000" stop="20261216010000 +0000" channel="TRACE_URBAN_FR">
-    
-    
-    <prod_key_test/>
-    
-    
-    <title lang="EN">TRACE DOC</title>
-    
-    
-    <category lang="EN"/>
-    
-    
-    <desc lang="EN">Unique documentaries on Ivorian culture.</desc>
-    
-    
-    <title lang="FR">TRACE DOC</title>
-    
-    
-    <category lang="FR"/>
-    
-    
-    <desc lang="FR">Les documentaires uniques sur la culture ivoirienne</desc>
-    
-    
-    <title lang="PT">TRACE DOC</title>
-    
-    
-    <category lang="PT"/>
-    
-    
-    <desc lang="PT">Documentários exclusivos sobre a cultura marfinense.</desc>
-    
-    
-    <icon src="https://filesapp.trace.tv/test/files/images/source/Trace_TV_Logo_w_1280_h_329.png" width="1920" height="1080"/>
-    
-    
-    <language/>
-    
-    
-    <date>20261230</date>
-    
-    
-    <length units="minutes">3600</length>
-    
-    
-    <episode-num system="105">105</episode-num>
-    
-    
-    <episode-num system="assetID">TRACE DOC</episode-num>
-    
-    
-    <credits/>
-    
-    
-    <video>
-      
-      
-      <present>yes</present>
-      
-      
-      <colour>yes</colour>
-      
-      
-      <quality>1920x1024</quality>
-      
-    
-    </video>
-    
-    
-    <rating/>
-    
-    
-    <audio>
-      
-      
-      <present>yes</present>
-      
-      
-      <stereo>stereo</stereo>
-      
-    
-    </audio>
-    
-  
-  </programme>
-  
-  
-  <programme start="20261216010000 +0000" stop="20261216020000 +0000" channel="TRACE_URBAN_FR">
-    
-    
-    <prod_key_test/>
-    
-    
-    <title lang="EN">ADULT ONLY</title>
-    
-    
-    <category lang="EN"/>
-    
-    
-    <desc lang="EN">The hottest videos censored on other channels but not on TRACE Urban.</desc>
-    
-    
-    <title lang="FR">ADULT ONLY</title>
-    
-    
-    <category lang="FR"/>
-    
-    
-    <desc lang="FR">Les vidéos les plus Hot censurées sur les autres chaînes mais pas sur TRACE Urban.</desc>
-    
-    
-    <title lang="PT">ADULT ONLY</title>
-    
-    
-    <category lang="PT"/>
-    
-    
-    <desc lang="PT">Os vídeos mais quentes censurados noutros canais, mas não no TRACE Urban.</desc>
-    
-    
-    <icon src="https://filesapp.trace.tv/test/files/images/source/Trace_TV_Logo_w_1280_h_329.png" width="1920" height="1080"/>
-    
-    
-    <language/>
-    
-    
-    <date>20261230</date>
-    
-    
-    <length units="minutes">3600</length>
-    
-    
-    <episode-num system="2048">2048</episode-num>
-    
-    
-    <episode-num system="assetID">ADULT ONLY</episode-num>
-    
-    
-    <credits/>
-    
-    
-    <video>
-      
-      
-      <present>yes</present>
-      
-      
-      <colour>yes</colour>
-      
-      
-      <quality>1920x1024</quality>
-      
-    
-    </video>
-    
-    
-    <rating/>
-    
-    
-    <audio>
-      
-      
-      <present>yes</present>
-      
-      
-      <stereo>stereo</stereo>
-      
-    
-    </audio>
-    
-  
-  </programme>
-  
-  
-  <programme start="20261216020000 +0000" stop="20261216030000 +0000" channel="TRACE_URBAN_FR">
-    
-    
-    <prod_key_test/>
-    
-    
-    <title lang="EN">TRACE BY NIGHT</title>
-    
-    
-    <category lang="EN"/>
-    
-    
-    <desc lang="EN">Got insomnia? Or do you want to spend the night with music? Watch TRACE BY NIGHT! </desc>
-    
-    
-    <title lang="FR">TRACE BY NIGHT</title>
-    
-    
-    <category lang="FR"/>
-    
-    
-    <desc lang="FR">Vous avez une insomnie ? Ou vous voulez passer la nuit en musique ? Regardez TRACE BY NIGHT !</desc>
-    
-    
-    <title lang="PT">TRACE BY NIGHT</title>
-    
-    
-    <category lang="PT"/>
-    
-    
-    <desc lang="PT">Tem insónias? Ou quer passar a noite com música? Veja o TRACE BY NIGHT!</desc>
-    
-    
-    <icon src="https://filesapp.trace.tv/test/files/images/source/Trace_TV_Logo_w_1280_h_329.png" width="1920" height="1080"/>
-    
-    
-    <language/>
-    
-    
-    <date>20261230</date>
-    
-    
-    <length units="minutes">3600</length>
-    
-    
-    <episode-num system="439">439</episode-num>
-    
-    
-    <episode-num system="assetID">TRACE BY NIGHT</episode-num>
-    
-    
-    <credits/>
-    
-    
-    <video>
-      
-      
-      <present>yes</present>
-      
-      
-      <colour>yes</colour>
-      
-      
-      <quality>1920x1024</quality>
-      
-    
-    </video>
-    
-    
-    <rating/>
-    
-    
-    <audio>
-      
-      
-      <present>yes</present>
-      
-      
-      <stereo>stereo</stereo>
-      
-    
-    </audio>
-    
-  
-  </programme>
-  
-  
-  <programme start="20261216030000 +0000" stop="20261216040000 +0000" channel="TRACE_URBAN_FR">
-    
-    
-    <prod_key_test/>
-    
-    
-    <title lang="EN">TRACE BY NIGHT</title>
-    
-    
-    <category lang="EN"/>
-    
-    
-    <desc lang="EN">Got insomnia? Or do you want to spend the night with music? Watch TRACE BY NIGHT! </desc>
-    
-    
-    <title lang="FR">TRACE BY NIGHT</title>
-    
-    
-    <category lang="FR"/>
-    
-    
-    <desc lang="FR">Vous avez une insomnie ? Ou vous voulez passer la nuit en musique ? Regardez TRACE BY NIGHT !</desc>
-    
-    
-    <title lang="PT">TRACE BY NIGHT</title>
-    
-    
-    <category lang="PT"/>
-    
-    
-    <desc lang="PT">Tem insónias? Ou quer passar a noite com música? Veja o TRACE BY NIGHT!</desc>
-    
-    
-    <icon src="https://filesapp.trace.tv/test/files/images/source/Trace_TV_Logo_w_1280_h_329.png" width="1920" height="1080"/>
-    
-    
-    <language/>
-    
-    
-    <date>20261230</date>
-    
-    
-    <length units="minutes">3600</length>
-    
-    
-    <episode-num system="440">440</episode-num>
-    
-    
-    <episode-num system="assetID">TRACE BY NIGHT</episode-num>
-    
-    
-    <credits/>
-    
-    
-    <video>
-      
-      
-      <present>yes</present>
-      
-      
-      <colour>yes</colour>
-      
-      
-      <quality>1920x1024</quality>
-      
-    
-    </video>
-    
-    
-    <rating/>
-    
-    
-    <audio>
-      
-      
-      <present>yes</present>
-      
-      
-      <stereo>stereo</stereo>
-      
-    
-    </audio>
-    
-  
-  </programme>
-  
-  
-  <programme start="20261216040000 +0000" stop="20261216050000 +0000" channel="TRACE_URBAN_FR">
-    
-    
-    <prod_key_test/>
-    
-    
-    <title lang="EN">HITS &amp; LYRICS</title>
-    
-    
-    <category lang="EN"/>
-    
-    
-    <desc lang="EN">Tune in to Trace and turn your living room into a karaoke room for 60 minutes, with the best music videos with subtitles. </desc>
-    
-    
-    <title lang="FR">HITS &amp; LYRICS</title>
-    
-    
-    <category lang="FR"/>
-    
-    
-    <desc lang="FR">Branche-toi sur Trace, transforme ton salon en salle de Karaoké pendant 60 minutes avec le meilleur des clips sous-titrés.</desc>
-    
-    
-    <title lang="PT">HITS &amp; LYRICS</title>
-    
-    
-    <category lang="PT"/>
-    
-    
-    <desc lang="PT">Ligue-se ao Trace e transforme a sua sala de estar numa sala de karaoke durante 60 minutos com os melhores clips legendados.</desc>
-    
-    
-    <icon src="https://filesapp.trace.tv/test/files/images/source/Trace_TV_Logo_w_1280_h_329.png" width="1920" height="1080"/>
-    
-    
-    <language/>
-    
-    
-    <date>20261230</date>
-    
-    
-    <length units="minutes">3600</length>
-    
-    
-    <episode-num system="1670">1670</episode-num>
-    
-    
-    <episode-num system="assetID">HITS &amp; LYRICS</episode-num>
-    
-    
-    <credits/>
-    
-    
-    <video>
-      
-      
-      <present>yes</present>
-      
-      
-      <colour>yes</colour>
-      
-      
-      <quality>1920x1024</quality>
-      
-    
-    </video>
-    
-    
-    <rating/>
-    
-    
-    <audio>
-      
-      
-      <present>yes</present>
-      
-      
-      <stereo>stereo</stereo>
-      
-    
-    </audio>
-    
-  
-  </programme>
-  
-  
-  <programme start="20261216050000 +0000" stop="20261216080000 +0000" channel="TRACE_URBAN_FR">
-    
-    
-    <prod_key_test/>
-    
-    
-    <title lang="EN">GOOD MORNING TRACE</title>
-    
-    
-    <category lang="EN"/>
-    
-    
-    <desc lang="EN">Music to start the morning off right and warm you up for the rest of the day.</desc>
-    
-    
-    <title lang="FR">GOOD MORNING TRACE</title>
-    
-    
-    <category lang="FR"/>
-    
-    
-    <desc lang="FR">De la musique pour bien commencer la matinée et se réchauffer pour le reste de la journée.</desc>
-    
-    
-    <title lang="PT">GOOD MORNING TRACE</title>
-    
-    
-    <category lang="PT"/>
-    
-    
-    <desc lang="PT">Música para começar bem a manhã e aquecer o resto do dia.</desc>
-    
-    
-    <icon src="https://filesapp.trace.tv/test/files/images/source/Trace_TV_Logo_w_1280_h_329.png" width="1920" height="1080"/>
-    
-    
-    <language/>
-    
-    
-    <date>20261230</date>
-    
-    
-    <length units="minutes">10800</length>
-    
-    
-    <episode-num system="397">397</episode-num>
-    
-    
-    <episode-num system="assetID">GOOD MORNING TRACE</episode-num>
-    
-    
-    <credits/>
-    
-    
-    <video>
-      
-      
-      <present>yes</present>
-      
-      
-      <colour>yes</colour>
-      
-      
-      <quality>1920x1024</quality>
-      
-    
-    </video>
-    
-    
-    <rating/>
-    
-    
-    <audio>
-      
-      
-      <present>yes</present>
-      
-      
-      <stereo>stereo</stereo>
-      
-    
-    </audio>
-    
-  
-  </programme>
-  
-  
-  <programme start="20261216080000 +0000" stop="20261216090000 +0000" channel="TRACE_URBAN_FR">
-    
-    
-    <prod_key_test/>
-    
-    
-    <title lang="EN">URBAN VIBES</title>
-    
-    
-    <category lang="EN"/>
-    
-    
-    <desc lang="EN">1 hour of non-stop hits to enhance the end of the morning with URBAN VIBES!</desc>
-    
-    
-    <title lang="FR">URBAN VIBES</title>
-    
-    
-    <category lang="FR"/>
-    
-    
-    <desc lang="FR">1 hour of non-stop hits to enhance the end of the morning with URBAN VIBES!</desc>
-    
-    
-    <title lang="PT">URBAN VIBES</title>
-    
-    
-    <category lang="PT"/>
-    
-    
-    <desc lang="PT">1 hora de hits ininterruptos para embelezar o final da manhã com URBAN VIBES!</desc>
-    
-    
-    <icon src="https://filesapp.trace.tv/test/files/images/source/Trace_TV_Logo_w_1280_h_329.png" width="1920" height="1080"/>
-    
-    
-    <language/>
-    
-    
-    <date>20261230</date>
-    
-    
-    <length units="minutes">3600</length>
-    
-    
-    <episode-num system="1582">1582</episode-num>
-    
-    
-    <episode-num system="assetID">URBAN VIBES</episode-num>
-    
-    
-    <credits/>
-    
-    
-    <video>
-      
-      
-      <present>yes</present>
-      
-      
-      <colour>yes</colour>
-      
-      
-      <quality>1920x1024</quality>
-      
-    
-    </video>
-    
-    
-    <rating/>
-    
-    
-    <audio>
-      
-      
-      <present>yes</present>
-      
-      
-      <stereo>stereo</stereo>
-      
-    
-    </audio>
-    
-  
-  </programme>
-  
-  
-  <programme start="20261216090000 +0000" stop="20261216100000 +0000" channel="TRACE_URBAN_FR">
-    
-    
-    <prod_key_test/>
-    
-    
-    <title lang="EN">LAMAL LIVE SHOW MUSIC</title>
-    
-    
-    <category lang="EN"/>
-    
-    
-    <desc lang="EN">LAMAL LIVE SHOW MUSIC</desc>
-    
-    
-    <title lang="FR">LAMAL LIVE SHOW MUSIC</title>
-    
-    
-    <category lang="FR"/>
-    
-    
-    <desc lang="FR">LAMAL LIVE SHOW MUSIC</desc>
-    
-    
-    <title lang="PT">LAMAL LIVE SHOW MUSIC</title>
-    
-    
-    <category lang="PT"/>
-    
-    
-    <desc lang="PT">LAMAL LIVE SHOW MUSIC</desc>
-    
-    
-    <icon src="https://filesapp.trace.tv/test/files/images/source/Trace_TV_Logo_w_1280_h_329.png" width="1920" height="1080"/>
-    
-    
-    <language/>
-    
-    
-    <date>20261230</date>
-    
-    
-    <length units="minutes">3600</length>
-    
-    
-    <episode-num system="2">2</episode-num>
-    
-    
-    <episode-num system="assetID">LAMAL LIVE SHOW MUSIC</episode-num>
-    
-    
-    <credits/>
-    
-    
-    <video>
-      
-      
-      <present>yes</present>
-      
-      
-      <colour>yes</colour>
-      
-      
-      <quality>1920x1024</quality>
-      
-    
-    </video>
-    
-    
-    <rating/>
-    
-    
-    <audio>
-      
-      
-      <present>yes</present>
-      
-      
-      <stereo>stereo</stereo>
-      
-    
-    </audio>
-    
-  
-  </programme>
-  
-  
-  <programme start="20261216100000 +0000" stop="20261216110000 +0000" channel="TRACE_URBAN_FR">
-    
-    
-    <prod_key_test/>
-    
-    
-    <title lang="EN">100% LADIES</title>
-    
-    
-    <category lang="EN"/>
-    
-    
-    <desc lang="EN">100% LADIES features a selection of the best female artists of the moment! An hour of 100% girl power!</desc>
-    
-    
-    <title lang="FR">100% LADIES</title>
-    
-    
-    <category lang="FR"/>
-    
-    
-    <desc lang="FR">Avec 100% LADIES, retrouvez une sélection des meilleures artistes féminines du moment ! Une heure 100% girl power !</desc>
-    
-    
-    <title lang="PT">100% LADIES</title>
-    
-    
-    <category lang="PT"/>
-    
-    
-    <desc lang="PT">100% LADIES apresenta uma seleção das melhores artistas femininas do momento! Uma hora de 100% girl power!</desc>
-    
-    
-    <icon src="https://filesapp.trace.tv/test/files/images/source/Trace_TV_Logo_w_1280_h_329.png" width="1920" height="1080"/>
-    
-    
-    <language/>
-    
-    
-    <date>20261230</date>
-    
-    
-    <length units="minutes">3600</length>
-    
-    
-    <episode-num system="128">128</episode-num>
-    
-    
-    <episode-num system="assetID">100% LADIES</episode-num>
-    
-    
-    <credits/>
-    
-    
-    <video>
-      
-      
-      <present>yes</present>
-      
-      
-      <colour>yes</colour>
-      
-      
-      <quality>1920x1024</quality>
-      
-    
-    </video>
-    
-    
-    <rating/>
-    
-    
-    <audio>
-      
-      
-      <present>yes</present>
-      
-      
-      <stereo>stereo</stereo>
-      
-    
-    </audio>
-    
-  
-  </programme>
-  
-  
-  <programme start="20261216110000 +0000" stop="20261216120000 +0000" channel="TRACE_URBAN_FR">
-    
-    
-    <prod_key_test/>
-    
-    
-    <title lang="EN">URBAN VIBES</title>
-    
-    
-    <category lang="EN"/>
-    
-    
-    <desc lang="EN">1 hour of non-stop hits to enhance the end of the morning with URBAN VIBES!</desc>
-    
-    
-    <title lang="FR">URBAN VIBES</title>
-    
-    
-    <category lang="FR"/>
-    
-    
-    <desc lang="FR">1 hour of non-stop hits to enhance the end of the morning with URBAN VIBES!</desc>
-    
-    
-    <title lang="PT">URBAN VIBES</title>
-    
-    
-    <category lang="PT"/>
-    
-    
-    <desc lang="PT">1 hora de hits ininterruptos para embelezar o final da manhã com URBAN VIBES!</desc>
-    
-    
-    <icon src="https://filesapp.trace.tv/test/files/images/source/Trace_TV_Logo_w_1280_h_329.png" width="1920" height="1080"/>
-    
-    
-    <language/>
-    
-    
-    <date>20261230</date>
-    
-    
-    <length units="minutes">3600</length>
-    
-    
-    <episode-num system="1583">1583</episode-num>
-    
-    
-    <episode-num system="assetID">URBAN VIBES</episode-num>
-    
-    
-    <credits/>
-    
-    
-    <video>
-      
-      
-      <present>yes</present>
-      
-      
-      <colour>yes</colour>
-      
-      
-      <quality>1920x1024</quality>
-      
-    
-    </video>
-    
-    
-    <rating/>
-    
-    
-    <audio>
-      
-      
-      <present>yes</present>
-      
-      
-      <stereo>stereo</stereo>
-      
-    
-    </audio>
-    
-  
-  </programme>
-  
-  
-  <programme start="20261216120000 +0000" stop="20261216130000 +0000" channel="TRACE_URBAN_FR">
-    
-    
-    <prod_key_test/>
-    
-    
-    <title lang="EN">CARIBBEAN VIBES</title>
-    
-    
-    <category lang="EN"/>
-    
-    
-    <desc lang="EN">TRACE highlights your best Caribbean titles between classics and hits of the moment</desc>
-    
-    
-    <title lang="FR">CARIBBEAN VIBES</title>
-    
-    
-    <category lang="FR"/>
-    
-    
-    <desc lang="FR">TRACE met en avant vos meilleurs titres caribéens, entre classiques et tubes du moment.</desc>
-    
-    
-    <title lang="PT">CARIBBEAN VIBES</title>
-    
-    
-    <category lang="PT"/>
-    
-    
-    <desc lang="PT">TRACE destaca seus melhores títulos caribenhos entre clássicos e sucessos do momento</desc>
-    
-    
-    <icon src="https://filesapp.trace.tv/test/files/images/source/Trace_TV_Logo_w_1280_h_329.png" width="1920" height="1080"/>
-    
-    
-    <language/>
-    
-    
-    <date>20261230</date>
-    
-    
-    <length units="minutes">3600</length>
-    
-    
-    <episode-num system="1112">1112</episode-num>
-    
-    
-    <episode-num system="assetID">CARIBBEAN VIBES</episode-num>
-    
-    
-    <credits/>
-    
-    
-    <video>
-      
-      
-      <present>yes</present>
-      
-      
-      <colour>yes</colour>
-      
-      
-      <quality>1920x1024</quality>
-      
-    
-    </video>
-    
-    
-    <rating/>
-    
-    
-    <audio>
-      
-      
-      <present>yes</present>
-      
-      
-      <stereo>stereo</stereo>
-      
-    
-    </audio>
-    
-  
-  </programme>
-  
-  
-  <programme start="20261216130000 +0000" stop="20261216140000 +0000" channel="TRACE_URBAN_FR">
-    
-    
-    <prod_key_test/>
-    
-    
-    <title lang="EN">URBAN VIBES</title>
-    
-    
-    <category lang="EN"/>
-    
-    
-    <desc lang="EN">1 hour of non-stop hits to enhance the end of the morning with URBAN VIBES!</desc>
-    
-    
-    <title lang="FR">URBAN VIBES</title>
-    
-    
-    <category lang="FR"/>
-    
-    
-    <desc lang="FR">1 hour of non-stop hits to enhance the end of the morning with URBAN VIBES!</desc>
-    
-    
-    <title lang="PT">URBAN VIBES</title>
-    
-    
-    <category lang="PT"/>
-    
-    
-    <desc lang="PT">1 hora de hits ininterruptos para embelezar o final da manhã com URBAN VIBES!</desc>
-    
-    
-    <icon src="https://filesapp.trace.tv/test/files/images/source/Trace_TV_Logo_w_1280_h_329.png" width="1920" height="1080"/>
-    
-    
-    <language/>
-    
-    
-    <date>20261230</date>
-    
-    
-    <length units="minutes">3600</length>
-    
-    
-    <episode-num system="1584">1584</episode-num>
-    
-    
-    <episode-num system="assetID">URBAN VIBES</episode-num>
-    
-    
-    <credits/>
-    
-    
-    <video>
-      
-      
-      <present>yes</present>
-      
-      
-      <colour>yes</colour>
-      
-      
-      <quality>1920x1024</quality>
-      
-    
-    </video>
-    
-    
-    <rating/>
-    
-    
-    <audio>
-      
-      
-      <present>yes</present>
-      
-      
-      <stereo>stereo</stereo>
-      
-    
-    </audio>
-    
-  
-  </programme>
-  
-  
-  <programme start="20261216140000 +0000" stop="20261216180000 +0000" channel="TRACE_URBAN_FR">
-    
-    
-    <prod_key_test/>
-    
-    
-    <title lang="EN">URBAN VIBES</title>
-    
-    
-    <category lang="EN"/>
-    
-    
-    <desc lang="EN">1 hour of non-stop hits to enhance the end of the morning with URBAN VIBES!</desc>
-    
-    
-    <title lang="FR">URBAN VIBES</title>
-    
-    
-    <category lang="FR"/>
-    
-    
-    <desc lang="FR">1 hour of non-stop hits to enhance the end of the morning with URBAN VIBES!</desc>
-    
-    
-    <title lang="PT">URBAN VIBES</title>
-    
-    
-    <category lang="PT"/>
-    
-    
-    <desc lang="PT">1 hora de hits ininterruptos para embelezar o final da manhã com URBAN VIBES!</desc>
-    
-    
-    <icon src="https://filesapp.trace.tv/test/files/images/source/Trace_TV_Logo_w_1280_h_329.png" width="1920" height="1080"/>
-    
-    
-    <language/>
-    
-    
-    <date>20261230</date>
-    
-    
-    <length units="minutes">14400</length>
-    
-    
-    <episode-num system="1118">1118</episode-num>
-    
-    
-    <episode-num system="assetID">URBAN VIBES</episode-num>
-    
-    
-    <credits/>
-    
-    
-    <video>
-      
-      
-      <present>yes</present>
-      
-      
-      <colour>yes</colour>
-      
-      
-      <quality>1920x1024</quality>
-      
-    
-    </video>
-    
-    
-    <rating/>
-    
-    
-    <audio>
-      
-      
-      <present>yes</present>
-      
-      
-      <stereo>stereo</stereo>
-      
-    
-    </audio>
-    
-  
-  </programme>
-  
-  
-  <programme start="20261216180000 +0000" stop="20261216184500 +0000" channel="TRACE_URBAN_FR">
-    
-    
-    <prod_key_test/>
-    
-    
-    <title lang="EN">HIT 10</title>
-    
-    
-    <category lang="EN"/>
-    
-    
-    <desc lang="EN">The daily ranking of the 10 best urban tracks of the moment, only on TRACE Urban. </desc>
-    
-    
-    <title lang="FR">HIT 10</title>
-    
-    
-    <category lang="FR"/>
-    
-    
-    <desc lang="FR">Le classement quotidien des 10 meilleurs titres urbains du moment, uniquement sur TRACE Urban.</desc>
-    
-    
-    <title lang="PT">HIT 10</title>
-    
-    
-    <category lang="PT"/>
-    
-    
-    <desc lang="PT">A classificação diária dos 10 melhores títulos urbanos do momento, apenas no TRACE Urban.</desc>
-    
-    
-    <icon src="https://filesapp.trace.tv/test/files/images/source/Trace_TV_Logo_w_1280_h_329.png" width="1920" height="1080"/>
-    
-    
-    <language/>
-    
-    
-    <date>20261230</date>
-    
-    
-    <length units="minutes">2700</length>
-    
-    
-    <episode-num system="410">410</episode-num>
-    
-    
-    <episode-num system="assetID">HIT 10</episode-num>
-    
-    
-    <credits/>
-    
-    
-    <video>
-      
-      
-      <present>yes</present>
-      
-      
-      <colour>yes</colour>
-      
-      
-      <quality>1920x1024</quality>
-      
-    
-    </video>
-    
-    
-    <rating/>
-    
-    
-    <audio>
-      
-      
-      <present>yes</present>
-      
-      
-      <stereo>stereo</stereo>
-      
-    
-    </audio>
-    
-  
-  </programme>
-  
-  
-  <programme start="20261216184500 +0000" stop="20261216200000 +0000" channel="TRACE_URBAN_FR">
-    
-    
-    <prod_key_test/>
-    
-    
-    <title lang="EN">URBAN VIBES</title>
-    
-    
-    <category lang="EN"/>
-    
-    
-    <desc lang="EN">1 hour of non-stop hits to brighten up the end of the morning with URBAN VIBES! </desc>
-    
-    
-    <title lang="FR">URBAN VIBES</title>
-    
-    
-    <category lang="FR"/>
-    
-    
-    <desc lang="FR">1 heure de hits non-stop pour embellir la fin de matinée avec URBAN VIBES !</desc>
-    
-    
-    <title lang="PT">URBAN VIBES</title>
-    
-    
-    <category lang="PT"/>
-    
-    
-    <desc lang="PT">1 hora de êxitos ininterruptos para animar o final da manhã com URBAN VIBES!</desc>
-    
-    
-    <icon src="https://filesapp.trace.tv/test/files/images/source/Trace_TV_Logo_w_1280_h_329.png" width="1920" height="1080"/>
-    
-    
-    <language/>
-    
-    
-    <date>20261230</date>
-    
-    
-    <length units="minutes">4500</length>
-    
-    
-    <episode-num system="285">285</episode-num>
-    
-    
-    <episode-num system="assetID">URBAN VIBES</episode-num>
-    
-    
-    <credits/>
-    
-    
-    <video>
-      
-      
-      <present>yes</present>
-      
-      
-      <colour>yes</colour>
-      
-      
-      <quality>1920x1024</quality>
-      
-    
-    </video>
-    
-    
-    <rating/>
-    
-    
-    <audio>
-      
-      
-      <present>yes</present>
-      
-      
-      <stereo>stereo</stereo>
-      
-    
-    </audio>
-    
-  
-  </programme>
-  
-  
-  <programme start="20261216200000 +0000" stop="20261216210000 +0000" channel="TRACE_URBAN_FR">
-    
-    
-    <prod_key_test/>
-    
-    
-    <title lang="EN">AFROBEAT VIBES</title>
-    
-    
-    <category lang="EN"/>
-    
-    
-    <desc lang="EN">TRACE showcases the best Nigerian and international Afrobeat tracks, from classics to the latest hits. </desc>
-    
-    
-    <title lang="FR">AFROBEAT VIBES</title>
-    
-    
-    <category lang="FR"/>
-    
-    
-    <desc lang="FR">TRACE met en avant les meilleurs titres afrobeat nigérians et internationaux, entre classiques et hits du moment</desc>
-    
-    
-    <title lang="PT">AFROBEAT VIBES</title>
-    
-    
-    <category lang="PT"/>
-    
-    
-    <desc lang="PT">TRACE apresenta o melhor do Afrobeat nigeriano e internacional, desde os clássicos até aos êxitos mais recentes.</desc>
-    
-    
-    <icon src="https://filesapp.trace.tv/test/files/images/source/Trace_TV_Logo_w_1280_h_329.png" width="1920" height="1080"/>
-    
-    
-    <language/>
-    
-    
-    <date>20261230</date>
-    
-    
-    <length units="minutes">3600</length>
-    
-    
-    <episode-num system="1173">1173</episode-num>
-    
-    
-    <episode-num system="assetID">AFROBEATS VIBES</episode-num>
-    
-    
-    <credits/>
-    
-    
-    <video>
-      
-      
-      <present>yes</present>
-      
-      
-      <colour>yes</colour>
-      
-      
-      <quality>1920x1024</quality>
-      
-    
-    </video>
-    
-    
-    <rating/>
-    
-    
-    <audio>
-      
-      
-      <present>yes</present>
-      
-      
-      <stereo>stereo</stereo>
-      
-    
-    </audio>
-    
-  
-  </programme>
-  
-  
-  <programme start="20261216210000 +0000" stop="20261216220000 +0000" channel="TRACE_URBAN_FR">
-    
-    
-    <prod_key_test/>
-    
-    
-    <title lang="EN">TRACE MAG</title>
-    
-    
-    <category lang="EN"/>
-    
-    
-    <desc lang="EN">The magazine of the Caribbean music scene: news, releases, portraits and the stories behind the artists.</desc>
-    
-    
-    <title lang="FR">TRACE MAG</title>
-    
-    
-    <category lang="FR"/>
-    
-    
-    <desc lang="FR">Le magazine consacré à la scène musicale des Caraïbes : actualités, sorties, portraits et histoires des artistes.</desc>
-    
-    
-    <title lang="PT">TRACE MAG</title>
-    
-    
-    <category lang="PT"/>
-    
-    
-    <desc lang="PT">A revista dedicada ao cenário musical caribenho: notícias, lançamentos, retratos e as histórias por trás dos artistas.</desc>
-    
-    
-    <icon src="https://filesapp.trace.tv/test/files/images/source/Trace_TV_Logo_w_1280_h_329.png" width="1920" height="1080"/>
-    
-    
-    <language/>
-    
-    
-    <date>20261230</date>
-    
-    
-    <length units="minutes">3600</length>
-    
-    
-    <episode-num system="118">118</episode-num>
-    
-    
-    <episode-num system="assetID">TRACE MAG</episode-num>
-    
-    
-    <credits/>
-    
-    
-    <video>
-      
-      
-      <present>yes</present>
-      
-      
-      <colour>yes</colour>
-      
-      
-      <quality>1920x1024</quality>
-      
-    
-    </video>
-    
-    
-    <rating/>
-    
-    
-    <audio>
-      
-      
-      <present>yes</present>
-      
-      
-      <stereo>stereo</stereo>
-      
-    
-    </audio>
-    
-  
-  </programme>
-  
-  
-  <programme start="20261216220000 +0000" stop="20261216230000 +0000" channel="TRACE_URBAN_FR">
-    
-    
-    <prod_key_test/>
-    
-    
-    <title lang="EN">TRACE CLASSICS</title>
-    
-    
-    <category lang="EN"/>
-    
-    
-    <desc lang="EN">TRACE Urban takes you back to the 90's and early 2000s to find the pioneers of urban music. Get ready for an exciting journey through time.</desc>
-    
-    
-    <title lang="FR">TRACE CLASSICS</title>
-    
-    
-    <category lang="FR"/>
-    
-    
-    <desc lang="FR">TRACE Urban takes you back to the 90's and early 2000s to find the pioneers of urban music. Get ready for an exciting journey through time.</desc>
-    
-    
-    <title lang="PT">TRACE CLASSICS</title>
-    
-    
-    <category lang="PT"/>
-    
-    
-    <desc lang="PT">TRACE Urban leva você de volta aos anos 90 e início dos anos 2000 para encontrar os pioneiros da música urbana. Prepare-se para uma emocionante viagem no tempo.</desc>
-    
-    
-    <icon src="https://filesapp.trace.tv/test/files/images/source/Trace_TV_Logo_w_1280_h_329.png" width="1920" height="1080"/>
-    
-    
-    <language/>
-    
-    
-    <date>20261230</date>
-    
-    
-    <length units="minutes">3600</length>
-    
-    
-    <episode-num system="1545">1545</episode-num>
-    
-    
-    <episode-num system="assetID">TRACE CLASSICS</episode-num>
-    
-    
-    <credits/>
-    
-    
-    <video>
-      
-      
-      <present>yes</present>
-      
-      
-      <colour>yes</colour>
-      
-      
-      <quality>1920x1024</quality>
-      
-    
-    </video>
-    
-    
-    <rating/>
-    
-    
-    <audio>
-      
-      
-      <present>yes</present>
-      
-      
-      <stereo>stereo</stereo>
-      
-    
-    </audio>
-    
-  
-  </programme>
-  
-  
-  <programme start="20261216230000 +0000" stop="20261217000000 +0000" channel="TRACE_URBAN_FR">
-    
-    
-    <prod_key_test/>
-    
-    
-    <title lang="EN">STREET CRED</title>
-    
-    
-    <category lang="EN"/>
-    
-    
-    <desc lang="EN">Artists from the French-speaking underground hip hop scene come for a daily dose of authenticity.</desc>
-    
-    
-    <title lang="FR">STREET CRED</title>
-    
-    
-    <category lang="FR"/>
-    
-    
-    <desc lang="FR">Les artistes de la scène underground hip hop francophone s'invitent pour une dose quotidienne d'authenticité.</desc>
-    
-    
-    <title lang="PT">STREET CRED</title>
-    
-    
-    <category lang="PT"/>
-    
-    
-    <desc lang="PT">Artistas da cena hip hop underground de língua francesa vêm em busca de uma dose diária de autenticidade.</desc>
-    
-    
-    <icon src="https://filesapp.trace.tv/test/files/images/source/Trace_TV_Logo_w_1280_h_329.png" width="1920" height="1080"/>
-    
-    
-    <language/>
-    
-    
-    <date>20261230</date>
-    
-    
-    <length units="minutes">3600</length>
-    
-    
-    <episode-num system="1985">1985</episode-num>
-    
-    
-    <episode-num system="assetID">STREET CRED</episode-num>
-    
-    
-    <credits/>
-    
-    
-    <video>
-      
-      
-      <present>yes</present>
-      
-      
-      <colour>yes</colour>
-      
-      
-      <quality>1920x1024</quality>
-      
-    
-    </video>
-    
-    
-    <rating/>
-    
-    
-    <audio>
-      
-      
-      <present>yes</present>
-      
-      
-      <stereo>stereo</stereo>
-      
-    
-    </audio>
-    
-  
-  </programme>
-  
-  
   <programme start="20261217000000 +0000" stop="20261217010000 +0000" channel="TRACE_URBAN_FR">
     
     
@@ -15597,7 +13944,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -15684,7 +14031,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -15771,7 +14118,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -15858,7 +14205,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -15945,7 +14292,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -16032,7 +14379,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">10800</length>
@@ -16119,7 +14466,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -16206,7 +14553,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -16293,7 +14640,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -16380,7 +14727,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -16467,7 +14814,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -16554,7 +14901,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -16641,7 +14988,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">14400</length>
@@ -16728,7 +15075,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">2700</length>
@@ -16815,7 +15162,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">4500</length>
@@ -16902,7 +15249,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -16989,7 +15336,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -17076,7 +15423,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -17163,7 +15510,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -17232,7 +15579,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -17319,7 +15666,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -17406,7 +15753,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -17493,7 +15840,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -17580,7 +15927,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -17667,7 +16014,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">10800</length>
@@ -17754,7 +16101,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">900</length>
@@ -17841,7 +16188,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">900</length>
@@ -17928,7 +16275,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">900</length>
@@ -18015,7 +16362,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">900</length>
@@ -18102,7 +16449,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -18189,7 +16536,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -18276,7 +16623,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -18363,7 +16710,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -18450,7 +16797,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">14400</length>
@@ -18537,7 +16884,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">2700</length>
@@ -18624,7 +16971,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">900</length>
@@ -18711,7 +17058,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">2700</length>
@@ -18798,7 +17145,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">900</length>
@@ -18885,7 +17232,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">900</length>
@@ -18972,7 +17319,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">2700</length>
@@ -19059,7 +17406,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -19146,7 +17493,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -19233,7 +17580,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -19320,7 +17667,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -19407,7 +17754,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -19494,7 +17841,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -19581,7 +17928,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -19668,7 +18015,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -19755,7 +18102,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -19842,7 +18189,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">10800</length>
@@ -19929,7 +18276,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -19998,7 +18345,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -20085,7 +18432,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -20172,7 +18519,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -20259,7 +18606,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">2700</length>
@@ -20346,7 +18693,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">900</length>
@@ -20433,7 +18780,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -20520,7 +18867,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -20607,7 +18954,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -20694,7 +19041,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -20781,7 +19128,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -20868,7 +19215,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -20955,7 +19302,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -21042,7 +19389,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -21129,7 +19476,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -21216,7 +19563,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -21303,7 +19650,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -21390,7 +19737,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -21477,7 +19824,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -21564,7 +19911,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -21651,7 +19998,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -21738,7 +20085,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -21825,7 +20172,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">10800</length>
@@ -21912,7 +20259,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -21999,7 +20346,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -22086,7 +20433,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">18000</length>
@@ -22173,7 +20520,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">7200</length>
@@ -22260,7 +20607,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -22347,7 +20694,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">7200</length>
@@ -22434,7 +20781,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -22521,7 +20868,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">2700</length>
@@ -22608,7 +20955,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">900</length>
@@ -22695,7 +21042,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -22782,7 +21129,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -22869,7 +21216,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -22956,7 +21303,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -23043,7 +21390,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -23130,7 +21477,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -23217,7 +21564,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -23304,7 +21651,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">10800</length>
@@ -23391,7 +21738,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">7200</length>
@@ -23478,7 +21825,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -23565,7 +21912,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -23652,7 +21999,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -23739,7 +22086,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -23826,7 +22173,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">14400</length>
@@ -23913,7 +22260,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">2700</length>
@@ -24000,7 +22347,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">4500</length>
@@ -24087,7 +22434,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -24174,7 +22521,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -24261,7 +22608,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -24348,7 +22695,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -24417,7 +22764,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -24504,7 +22851,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -24591,7 +22938,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -24678,7 +23025,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -24765,7 +23112,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -24852,7 +23199,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">10800</length>
@@ -24939,7 +23286,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">7200</length>
@@ -25026,7 +23373,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -25113,7 +23460,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -25200,7 +23547,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -25287,7 +23634,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -25374,7 +23721,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">14400</length>
@@ -25461,7 +23808,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">2700</length>
@@ -25548,7 +23895,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">4500</length>
@@ -25635,7 +23982,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">2700</length>
@@ -25722,7 +24069,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">900</length>
@@ -25791,7 +24138,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -25878,7 +24225,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -25965,7 +24312,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -26052,7 +24399,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -26139,7 +24486,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -26226,7 +24573,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -26313,7 +24660,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -26400,7 +24747,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -26487,7 +24834,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">10800</length>
@@ -26574,7 +24921,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -26661,7 +25008,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -26748,7 +25095,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -26835,7 +25182,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -26922,7 +25269,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -27009,7 +25356,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -27096,7 +25443,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">14400</length>
@@ -27183,7 +25530,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">2700</length>
@@ -27270,7 +25617,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">4500</length>
@@ -27357,7 +25704,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -27444,7 +25791,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -27531,7 +25878,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -27618,7 +25965,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -27705,7 +26052,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -27792,7 +26139,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -27879,7 +26226,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -27966,7 +26313,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -28053,7 +26400,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -28140,7 +26487,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">10800</length>
@@ -28227,7 +26574,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -28314,7 +26661,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -28401,7 +26748,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -28488,7 +26835,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -28575,7 +26922,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -28662,7 +27009,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -28749,7 +27096,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">14400</length>
@@ -28836,7 +27183,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">2700</length>
@@ -28923,7 +27270,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">4500</length>
@@ -29010,7 +27357,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -29097,7 +27444,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -29184,7 +27531,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -29271,7 +27618,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -29340,7 +27687,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -29427,7 +27774,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -29514,7 +27861,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -29601,7 +27948,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -29688,7 +28035,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -29775,7 +28122,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">10800</length>
@@ -29862,7 +28209,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">900</length>
@@ -29949,7 +28296,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">900</length>
@@ -30036,7 +28383,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">900</length>
@@ -30123,7 +28470,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">900</length>
@@ -30210,7 +28557,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -30297,7 +28644,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -30384,7 +28731,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -30471,7 +28818,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -30558,7 +28905,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">14400</length>
@@ -30645,7 +28992,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">2700</length>
@@ -30732,7 +29079,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">900</length>
@@ -30819,7 +29166,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">2700</length>
@@ -30906,7 +29253,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">900</length>
@@ -30993,7 +29340,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">900</length>
@@ -31080,7 +29427,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">2700</length>
@@ -31167,7 +29514,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -31254,7 +29601,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -31341,7 +29688,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -31428,7 +29775,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -31515,7 +29862,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -31602,7 +29949,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -31689,7 +30036,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -31776,7 +30123,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -31863,7 +30210,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -31950,7 +30297,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">10800</length>
@@ -32037,7 +30384,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -32106,7 +30453,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -32193,7 +30540,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -32280,7 +30627,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -32367,7 +30714,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">2700</length>
@@ -32454,7 +30801,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">900</length>
@@ -32541,7 +30888,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -32628,7 +30975,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -32715,7 +31062,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -32802,7 +31149,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -32889,7 +31236,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -32976,7 +31323,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -33063,7 +31410,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -33150,7 +31497,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -33237,7 +31584,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -33324,7 +31671,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -33411,7 +31758,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -33498,7 +31845,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -33585,7 +31932,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -33672,7 +32019,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -33759,7 +32106,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -33846,7 +32193,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -33933,7 +32280,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">10800</length>
@@ -34020,7 +32367,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -34107,7 +32454,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -34194,7 +32541,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">18000</length>
@@ -34281,7 +32628,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">7200</length>
@@ -34368,7 +32715,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -34455,7 +32802,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">7200</length>
@@ -34542,7 +32889,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -34629,7 +32976,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">2700</length>
@@ -34716,7 +33063,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">900</length>
@@ -34803,7 +33150,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -34890,7 +33237,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -34977,7 +33324,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -35064,7 +33411,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -35151,7 +33498,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -35238,7 +33585,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -35325,7 +33672,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -35412,7 +33759,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">10800</length>
@@ -35499,7 +33846,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">7200</length>
@@ -35586,7 +33933,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -35673,7 +34020,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -35760,7 +34107,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -35847,7 +34194,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -35934,7 +34281,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">14400</length>
@@ -36021,7 +34368,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">2700</length>
@@ -36108,7 +34455,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">4500</length>
@@ -36195,7 +34542,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -36282,7 +34629,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -36369,7 +34716,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -36456,7 +34803,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -36525,7 +34872,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -36612,7 +34959,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -36699,7 +35046,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -36786,7 +35133,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -36873,7 +35220,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -36960,7 +35307,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">10800</length>
@@ -37047,7 +35394,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">7200</length>
@@ -37134,7 +35481,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -37221,7 +35568,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -37308,7 +35655,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -37395,7 +35742,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -37482,7 +35829,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">14400</length>
@@ -37569,7 +35916,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">2700</length>
@@ -37656,7 +36003,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">4500</length>
@@ -37743,7 +36090,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">2700</length>
@@ -37830,7 +36177,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">900</length>
@@ -37899,7 +36246,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -37986,7 +36333,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -38073,7 +36420,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -38160,7 +36507,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -38247,7 +36594,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -38334,7 +36681,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -38421,7 +36768,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -38508,7 +36855,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -38595,7 +36942,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">10800</length>
@@ -38682,7 +37029,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -38769,7 +37116,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -38856,7 +37203,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -38943,7 +37290,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -39030,7 +37377,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -39117,7 +37464,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -39204,7 +37551,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">14400</length>
@@ -39291,7 +37638,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">2700</length>
@@ -39378,7 +37725,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">4500</length>
@@ -39465,7 +37812,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -39552,7 +37899,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -39639,7 +37986,7 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
@@ -39726,13 +38073,1666 @@ Nossa equipe matinal está aqui para dar aquele gás no seu despertar!
     <language/>
     
     
-    <date>20261230</date>
+    <date>20261231</date>
     
     
     <length units="minutes">3600</length>
     
     
     <episode-num system="1999">1999</episode-num>
+    
+    
+    <episode-num system="assetID">STREET CRED</episode-num>
+    
+    
+    <credits/>
+    
+    
+    <video>
+      
+      
+      <present>yes</present>
+      
+      
+      <colour>yes</colour>
+      
+      
+      <quality>1920x1024</quality>
+      
+    
+    </video>
+    
+    
+    <rating/>
+    
+    
+    <audio>
+      
+      
+      <present>yes</present>
+      
+      
+      <stereo>stereo</stereo>
+      
+    
+    </audio>
+    
+  
+  </programme>
+  
+  
+  <programme start="20261231000000 +0000" stop="20261231010000 +0000" channel="TRACE_URBAN_FR">
+    
+    
+    <prod_key_test/>
+    
+    
+    <title lang="EN">TRACE MAG</title>
+    
+    
+    <category lang="EN"/>
+    
+    
+    <desc lang="EN">The magazine of the Caribbean music scene: news, releases, portraits and the stories behind the artists.</desc>
+    
+    
+    <title lang="FR">TRACE MAG</title>
+    
+    
+    <category lang="FR"/>
+    
+    
+    <desc lang="FR">Le magazine consacré à la scène musicale des Caraïbes : actualités, sorties, portraits et histoires des artistes.</desc>
+    
+    
+    <title lang="PT">TRACE MAG</title>
+    
+    
+    <category lang="PT"/>
+    
+    
+    <desc lang="PT">A revista dedicada ao cenário musical caribenho: notícias, lançamentos, retratos e as histórias por trás dos artistas.</desc>
+    
+    
+    <icon src="https://filesapp.trace.tv/test/files/images/source/Trace_TV_Logo_w_1280_h_329.png" width="1920" height="1080"/>
+    
+    
+    <language/>
+    
+    
+    <date>20261231</date>
+    
+    
+    <length units="minutes">3600</length>
+    
+    
+    <episode-num system="120">120</episode-num>
+    
+    
+    <episode-num system="assetID">TRACE MAG</episode-num>
+    
+    
+    <credits/>
+    
+    
+    <video>
+      
+      
+      <present>yes</present>
+      
+      
+      <colour>yes</colour>
+      
+      
+      <quality>1920x1024</quality>
+      
+    
+    </video>
+    
+    
+    <rating/>
+    
+    
+    <audio>
+      
+      
+      <present>yes</present>
+      
+      
+      <stereo>stereo</stereo>
+      
+    
+    </audio>
+    
+  
+  </programme>
+  
+  
+  <programme start="20261231010000 +0000" stop="20261231020000 +0000" channel="TRACE_URBAN_FR">
+    
+    
+    <prod_key_test/>
+    
+    
+    <title lang="EN">ADULT ONLY</title>
+    
+    
+    <category lang="EN"/>
+    
+    
+    <desc lang="EN">The hottest videos censored on other channels but not on TRACE Urban.</desc>
+    
+    
+    <title lang="FR">ADULT ONLY</title>
+    
+    
+    <category lang="FR"/>
+    
+    
+    <desc lang="FR">Les vidéos les plus Hot censurées sur les autres chaînes mais pas sur TRACE Urban.</desc>
+    
+    
+    <title lang="PT">ADULT ONLY</title>
+    
+    
+    <category lang="PT"/>
+    
+    
+    <desc lang="PT">Os vídeos mais quentes censurados noutros canais, mas não no TRACE Urban.</desc>
+    
+    
+    <icon src="https://filesapp.trace.tv/test/files/images/source/Trace_TV_Logo_w_1280_h_329.png" width="1920" height="1080"/>
+    
+    
+    <language/>
+    
+    
+    <date>20261231</date>
+    
+    
+    <length units="minutes">3600</length>
+    
+    
+    <episode-num system="2063">2063</episode-num>
+    
+    
+    <episode-num system="assetID">ADULT ONLY</episode-num>
+    
+    
+    <credits/>
+    
+    
+    <video>
+      
+      
+      <present>yes</present>
+      
+      
+      <colour>yes</colour>
+      
+      
+      <quality>1920x1024</quality>
+      
+    
+    </video>
+    
+    
+    <rating/>
+    
+    
+    <audio>
+      
+      
+      <present>yes</present>
+      
+      
+      <stereo>stereo</stereo>
+      
+    
+    </audio>
+    
+  
+  </programme>
+  
+  
+  <programme start="20261231020000 +0000" stop="20261231030000 +0000" channel="TRACE_URBAN_FR">
+    
+    
+    <prod_key_test/>
+    
+    
+    <title lang="EN">TRACE BY NIGHT</title>
+    
+    
+    <category lang="EN"/>
+    
+    
+    <desc lang="EN">Got insomnia? Or do you want to spend the night with music? Watch TRACE BY NIGHT! </desc>
+    
+    
+    <title lang="FR">TRACE BY NIGHT</title>
+    
+    
+    <category lang="FR"/>
+    
+    
+    <desc lang="FR">Vous avez une insomnie ? Ou vous voulez passer la nuit en musique ? Regardez TRACE BY NIGHT !</desc>
+    
+    
+    <title lang="PT">TRACE BY NIGHT</title>
+    
+    
+    <category lang="PT"/>
+    
+    
+    <desc lang="PT">Tem insónias? Ou quer passar a noite com música? Veja o TRACE BY NIGHT!</desc>
+    
+    
+    <icon src="https://filesapp.trace.tv/test/files/images/source/Trace_TV_Logo_w_1280_h_329.png" width="1920" height="1080"/>
+    
+    
+    <language/>
+    
+    
+    <date>20261231</date>
+    
+    
+    <length units="minutes">3600</length>
+    
+    
+    <episode-num system="469">469</episode-num>
+    
+    
+    <episode-num system="assetID">TRACE BY NIGHT</episode-num>
+    
+    
+    <credits/>
+    
+    
+    <video>
+      
+      
+      <present>yes</present>
+      
+      
+      <colour>yes</colour>
+      
+      
+      <quality>1920x1024</quality>
+      
+    
+    </video>
+    
+    
+    <rating/>
+    
+    
+    <audio>
+      
+      
+      <present>yes</present>
+      
+      
+      <stereo>stereo</stereo>
+      
+    
+    </audio>
+    
+  
+  </programme>
+  
+  
+  <programme start="20261231030000 +0000" stop="20261231040000 +0000" channel="TRACE_URBAN_FR">
+    
+    
+    <prod_key_test/>
+    
+    
+    <title lang="EN">TRACE BY NIGHT</title>
+    
+    
+    <category lang="EN"/>
+    
+    
+    <desc lang="EN">Got insomnia? Or do you want to spend the night with music? Watch TRACE BY NIGHT! </desc>
+    
+    
+    <title lang="FR">TRACE BY NIGHT</title>
+    
+    
+    <category lang="FR"/>
+    
+    
+    <desc lang="FR">Vous avez une insomnie ? Ou vous voulez passer la nuit en musique ? Regardez TRACE BY NIGHT !</desc>
+    
+    
+    <title lang="PT">TRACE BY NIGHT</title>
+    
+    
+    <category lang="PT"/>
+    
+    
+    <desc lang="PT">Tem insónias? Ou quer passar a noite com música? Veja o TRACE BY NIGHT!</desc>
+    
+    
+    <icon src="https://filesapp.trace.tv/test/files/images/source/Trace_TV_Logo_w_1280_h_329.png" width="1920" height="1080"/>
+    
+    
+    <language/>
+    
+    
+    <date>20261231</date>
+    
+    
+    <length units="minutes">3600</length>
+    
+    
+    <episode-num system="470">470</episode-num>
+    
+    
+    <episode-num system="assetID">TRACE BY NIGHT</episode-num>
+    
+    
+    <credits/>
+    
+    
+    <video>
+      
+      
+      <present>yes</present>
+      
+      
+      <colour>yes</colour>
+      
+      
+      <quality>1920x1024</quality>
+      
+    
+    </video>
+    
+    
+    <rating/>
+    
+    
+    <audio>
+      
+      
+      <present>yes</present>
+      
+      
+      <stereo>stereo</stereo>
+      
+    
+    </audio>
+    
+  
+  </programme>
+  
+  
+  <programme start="20261231040000 +0000" stop="20261231050000 +0000" channel="TRACE_URBAN_FR">
+    
+    
+    <prod_key_test/>
+    
+    
+    <title lang="EN">HITS &amp; LYRICS</title>
+    
+    
+    <category lang="EN"/>
+    
+    
+    <desc lang="EN">Tune in to Trace and turn your living room into a karaoke room for 60 minutes, with the best music videos with subtitles. </desc>
+    
+    
+    <title lang="FR">HITS &amp; LYRICS</title>
+    
+    
+    <category lang="FR"/>
+    
+    
+    <desc lang="FR">Branche-toi sur Trace, transforme ton salon en salle de Karaoké pendant 60 minutes avec le meilleur des clips sous-titrés.</desc>
+    
+    
+    <title lang="PT">HITS &amp; LYRICS</title>
+    
+    
+    <category lang="PT"/>
+    
+    
+    <desc lang="PT">Ligue-se ao Trace e transforme a sua sala de estar numa sala de karaoke durante 60 minutos com os melhores clips legendados.</desc>
+    
+    
+    <icon src="https://filesapp.trace.tv/test/files/images/source/Trace_TV_Logo_w_1280_h_329.png" width="1920" height="1080"/>
+    
+    
+    <language/>
+    
+    
+    <date>20261231</date>
+    
+    
+    <length units="minutes">3600</length>
+    
+    
+    <episode-num system="1685">1685</episode-num>
+    
+    
+    <episode-num system="assetID">HITS &amp; LYRICS</episode-num>
+    
+    
+    <credits/>
+    
+    
+    <video>
+      
+      
+      <present>yes</present>
+      
+      
+      <colour>yes</colour>
+      
+      
+      <quality>1920x1024</quality>
+      
+    
+    </video>
+    
+    
+    <rating/>
+    
+    
+    <audio>
+      
+      
+      <present>yes</present>
+      
+      
+      <stereo>stereo</stereo>
+      
+    
+    </audio>
+    
+  
+  </programme>
+  
+  
+  <programme start="20261231050000 +0000" stop="20261231080000 +0000" channel="TRACE_URBAN_FR">
+    
+    
+    <prod_key_test/>
+    
+    
+    <title lang="EN">GOOD MORNING TRACE</title>
+    
+    
+    <category lang="EN"/>
+    
+    
+    <desc lang="EN">Music to start the morning off right and warm you up for the rest of the day.</desc>
+    
+    
+    <title lang="FR">GOOD MORNING TRACE</title>
+    
+    
+    <category lang="FR"/>
+    
+    
+    <desc lang="FR">De la musique pour bien commencer la matinée et se réchauffer pour le reste de la journée.</desc>
+    
+    
+    <title lang="PT">GOOD MORNING TRACE</title>
+    
+    
+    <category lang="PT"/>
+    
+    
+    <desc lang="PT">Música para começar bem a manhã e aquecer o resto do dia.</desc>
+    
+    
+    <icon src="https://filesapp.trace.tv/test/files/images/source/Trace_TV_Logo_w_1280_h_329.png" width="1920" height="1080"/>
+    
+    
+    <language/>
+    
+    
+    <date>20261231</date>
+    
+    
+    <length units="minutes">10800</length>
+    
+    
+    <episode-num system="412">412</episode-num>
+    
+    
+    <episode-num system="assetID">GOOD MORNING TRACE</episode-num>
+    
+    
+    <credits/>
+    
+    
+    <video>
+      
+      
+      <present>yes</present>
+      
+      
+      <colour>yes</colour>
+      
+      
+      <quality>1920x1024</quality>
+      
+    
+    </video>
+    
+    
+    <rating/>
+    
+    
+    <audio>
+      
+      
+      <present>yes</present>
+      
+      
+      <stereo>stereo</stereo>
+      
+    
+    </audio>
+    
+  
+  </programme>
+  
+  
+  <programme start="20261231080000 +0000" stop="20261231090000 +0000" channel="TRACE_URBAN_FR">
+    
+    
+    <prod_key_test/>
+    
+    
+    <title lang="EN">URBAN VIBES</title>
+    
+    
+    <category lang="EN"/>
+    
+    
+    <desc lang="EN">1 hour of non-stop hits to enhance the end of the morning with URBAN VIBES!</desc>
+    
+    
+    <title lang="FR">URBAN VIBES</title>
+    
+    
+    <category lang="FR"/>
+    
+    
+    <desc lang="FR">1 hour of non-stop hits to enhance the end of the morning with URBAN VIBES!</desc>
+    
+    
+    <title lang="PT">URBAN VIBES</title>
+    
+    
+    <category lang="PT"/>
+    
+    
+    <desc lang="PT">1 hora de hits ininterruptos para embelezar o final da manhã com URBAN VIBES!</desc>
+    
+    
+    <icon src="https://filesapp.trace.tv/test/files/images/source/Trace_TV_Logo_w_1280_h_329.png" width="1920" height="1080"/>
+    
+    
+    <language/>
+    
+    
+    <date>20261231</date>
+    
+    
+    <length units="minutes">3600</length>
+    
+    
+    <episode-num system="1607">1607</episode-num>
+    
+    
+    <episode-num system="assetID">URBAN VIBES</episode-num>
+    
+    
+    <credits/>
+    
+    
+    <video>
+      
+      
+      <present>yes</present>
+      
+      
+      <colour>yes</colour>
+      
+      
+      <quality>1920x1024</quality>
+      
+    
+    </video>
+    
+    
+    <rating/>
+    
+    
+    <audio>
+      
+      
+      <present>yes</present>
+      
+      
+      <stereo>stereo</stereo>
+      
+    
+    </audio>
+    
+  
+  </programme>
+  
+  
+  <programme start="20261231090000 +0000" stop="20261231100000 +0000" channel="TRACE_URBAN_FR">
+    
+    
+    <prod_key_test/>
+    
+    
+    <title lang="EN">PORTRAIT</title>
+    
+    
+    <category lang="EN"/>
+    
+    
+    <desc lang="EN">Interviews with public figures, artists, politicians, and cultural figures</desc>
+    
+    
+    <title lang="FR">PORTRAIT</title>
+    
+    
+    <category lang="FR"/>
+    
+    
+    <desc lang="FR">Interviews de personnalités, artistes, homme politique, acteur culturel</desc>
+    
+    
+    <title lang="PT">PORTRAIT</title>
+    
+    
+    <category lang="PT"/>
+    
+    
+    <desc lang="PT"/>
+    
+    
+    <icon src="https://filesapp.trace.tv/test/files/images/source/Trace_TV_Logo_w_1280_h_329.png" width="1920" height="1080"/>
+    
+    
+    <language/>
+    
+    
+    <date>20261231</date>
+    
+    
+    <length units="minutes">3600</length>
+    
+    
+    <episode-num system="4">4</episode-num>
+    
+    
+    <episode-num system="assetID">PORTRAIT</episode-num>
+    
+    
+    <credits/>
+    
+    
+    <video>
+      
+      
+      <present>yes</present>
+      
+      
+      <colour>yes</colour>
+      
+      
+      <quality>1920x1024</quality>
+      
+    
+    </video>
+    
+    
+    <rating/>
+    
+    
+    <audio>
+      
+      
+      <present>yes</present>
+      
+      
+      <stereo>stereo</stereo>
+      
+    
+    </audio>
+    
+  
+  </programme>
+  
+  
+  <programme start="20261231100000 +0000" stop="20261231110000 +0000" channel="TRACE_URBAN_FR">
+    
+    
+    <prod_key_test/>
+    
+    
+    <title lang="EN">100% LADIES</title>
+    
+    
+    <category lang="EN"/>
+    
+    
+    <desc lang="EN">100% LADIES features a selection of the best female artists of the moment! An hour of 100% girl power!</desc>
+    
+    
+    <title lang="FR">100% LADIES</title>
+    
+    
+    <category lang="FR"/>
+    
+    
+    <desc lang="FR">Avec 100% LADIES, retrouvez une sélection des meilleures artistes féminines du moment ! Une heure 100% girl power !</desc>
+    
+    
+    <title lang="PT">100% LADIES</title>
+    
+    
+    <category lang="PT"/>
+    
+    
+    <desc lang="PT">100% LADIES apresenta uma seleção das melhores artistas femininas do momento! Uma hora de 100% girl power!</desc>
+    
+    
+    <icon src="https://filesapp.trace.tv/test/files/images/source/Trace_TV_Logo_w_1280_h_329.png" width="1920" height="1080"/>
+    
+    
+    <language/>
+    
+    
+    <date>20261231</date>
+    
+    
+    <length units="minutes">3600</length>
+    
+    
+    <episode-num system="139">139</episode-num>
+    
+    
+    <episode-num system="assetID">100% LADIES</episode-num>
+    
+    
+    <credits/>
+    
+    
+    <video>
+      
+      
+      <present>yes</present>
+      
+      
+      <colour>yes</colour>
+      
+      
+      <quality>1920x1024</quality>
+      
+    
+    </video>
+    
+    
+    <rating/>
+    
+    
+    <audio>
+      
+      
+      <present>yes</present>
+      
+      
+      <stereo>stereo</stereo>
+      
+    
+    </audio>
+    
+  
+  </programme>
+  
+  
+  <programme start="20261231110000 +0000" stop="20261231120000 +0000" channel="TRACE_URBAN_FR">
+    
+    
+    <prod_key_test/>
+    
+    
+    <title lang="EN">URBAN VIBES</title>
+    
+    
+    <category lang="EN"/>
+    
+    
+    <desc lang="EN">1 hour of non-stop hits to enhance the end of the morning with URBAN VIBES!</desc>
+    
+    
+    <title lang="FR">URBAN VIBES</title>
+    
+    
+    <category lang="FR"/>
+    
+    
+    <desc lang="FR">1 hour of non-stop hits to enhance the end of the morning with URBAN VIBES!</desc>
+    
+    
+    <title lang="PT">URBAN VIBES</title>
+    
+    
+    <category lang="PT"/>
+    
+    
+    <desc lang="PT">1 hora de hits ininterruptos para embelezar o final da manhã com URBAN VIBES!</desc>
+    
+    
+    <icon src="https://filesapp.trace.tv/test/files/images/source/Trace_TV_Logo_w_1280_h_329.png" width="1920" height="1080"/>
+    
+    
+    <language/>
+    
+    
+    <date>20261231</date>
+    
+    
+    <length units="minutes">3600</length>
+    
+    
+    <episode-num system="1608">1608</episode-num>
+    
+    
+    <episode-num system="assetID">URBAN VIBES</episode-num>
+    
+    
+    <credits/>
+    
+    
+    <video>
+      
+      
+      <present>yes</present>
+      
+      
+      <colour>yes</colour>
+      
+      
+      <quality>1920x1024</quality>
+      
+    
+    </video>
+    
+    
+    <rating/>
+    
+    
+    <audio>
+      
+      
+      <present>yes</present>
+      
+      
+      <stereo>stereo</stereo>
+      
+    
+    </audio>
+    
+  
+  </programme>
+  
+  
+  <programme start="20261231120000 +0000" stop="20261231130000 +0000" channel="TRACE_URBAN_FR">
+    
+    
+    <prod_key_test/>
+    
+    
+    <title lang="EN">AFROBEAT VIBES</title>
+    
+    
+    <category lang="EN"/>
+    
+    
+    <desc lang="EN">TRACE showcases the best Nigerian and international Afrobeat tracks, from classics to the latest hits. </desc>
+    
+    
+    <title lang="FR">AFROBEAT VIBES</title>
+    
+    
+    <category lang="FR"/>
+    
+    
+    <desc lang="FR">TRACE met en avant les meilleurs titres afrobeat nigérians et internationaux, entre classiques et hits du moment</desc>
+    
+    
+    <title lang="PT">AFROBEAT VIBES</title>
+    
+    
+    <category lang="PT"/>
+    
+    
+    <desc lang="PT">TRACE apresenta o melhor do Afrobeat nigeriano e internacional, desde os clássicos até aos êxitos mais recentes.</desc>
+    
+    
+    <icon src="https://filesapp.trace.tv/test/files/images/source/Trace_TV_Logo_w_1280_h_329.png" width="1920" height="1080"/>
+    
+    
+    <language/>
+    
+    
+    <date>20261231</date>
+    
+    
+    <length units="minutes">3600</length>
+    
+    
+    <episode-num system="1141">1141</episode-num>
+    
+    
+    <episode-num system="assetID">AFROBEATS VIBES</episode-num>
+    
+    
+    <credits/>
+    
+    
+    <video>
+      
+      
+      <present>yes</present>
+      
+      
+      <colour>yes</colour>
+      
+      
+      <quality>1920x1024</quality>
+      
+    
+    </video>
+    
+    
+    <rating/>
+    
+    
+    <audio>
+      
+      
+      <present>yes</present>
+      
+      
+      <stereo>stereo</stereo>
+      
+    
+    </audio>
+    
+  
+  </programme>
+  
+  
+  <programme start="20261231130000 +0000" stop="20261231140000 +0000" channel="TRACE_URBAN_FR">
+    
+    
+    <prod_key_test/>
+    
+    
+    <title lang="EN">URBAN VIBES</title>
+    
+    
+    <category lang="EN"/>
+    
+    
+    <desc lang="EN">1 hour of non-stop hits to enhance the end of the morning with URBAN VIBES!</desc>
+    
+    
+    <title lang="FR">URBAN VIBES</title>
+    
+    
+    <category lang="FR"/>
+    
+    
+    <desc lang="FR">1 hour of non-stop hits to enhance the end of the morning with URBAN VIBES!</desc>
+    
+    
+    <title lang="PT">URBAN VIBES</title>
+    
+    
+    <category lang="PT"/>
+    
+    
+    <desc lang="PT">1 hora de hits ininterruptos para embelezar o final da manhã com URBAN VIBES!</desc>
+    
+    
+    <icon src="https://filesapp.trace.tv/test/files/images/source/Trace_TV_Logo_w_1280_h_329.png" width="1920" height="1080"/>
+    
+    
+    <language/>
+    
+    
+    <date>20261231</date>
+    
+    
+    <length units="minutes">3600</length>
+    
+    
+    <episode-num system="1609">1609</episode-num>
+    
+    
+    <episode-num system="assetID">URBAN VIBES</episode-num>
+    
+    
+    <credits/>
+    
+    
+    <video>
+      
+      
+      <present>yes</present>
+      
+      
+      <colour>yes</colour>
+      
+      
+      <quality>1920x1024</quality>
+      
+    
+    </video>
+    
+    
+    <rating/>
+    
+    
+    <audio>
+      
+      
+      <present>yes</present>
+      
+      
+      <stereo>stereo</stereo>
+      
+    
+    </audio>
+    
+  
+  </programme>
+  
+  
+  <programme start="20261231140000 +0000" stop="20261231180000 +0000" channel="TRACE_URBAN_FR">
+    
+    
+    <prod_key_test/>
+    
+    
+    <title lang="EN">URBAN VIBES</title>
+    
+    
+    <category lang="EN"/>
+    
+    
+    <desc lang="EN">1 hour of non-stop hits to enhance the end of the morning with URBAN VIBES!</desc>
+    
+    
+    <title lang="FR">URBAN VIBES</title>
+    
+    
+    <category lang="FR"/>
+    
+    
+    <desc lang="FR">1 hour of non-stop hits to enhance the end of the morning with URBAN VIBES!</desc>
+    
+    
+    <title lang="PT">URBAN VIBES</title>
+    
+    
+    <category lang="PT"/>
+    
+    
+    <desc lang="PT">1 hora de hits ininterruptos para embelezar o final da manhã com URBAN VIBES!</desc>
+    
+    
+    <icon src="https://filesapp.trace.tv/test/files/images/source/Trace_TV_Logo_w_1280_h_329.png" width="1920" height="1080"/>
+    
+    
+    <language/>
+    
+    
+    <date>20261231</date>
+    
+    
+    <length units="minutes">14400</length>
+    
+    
+    <episode-num system="1127">1127</episode-num>
+    
+    
+    <episode-num system="assetID">URBAN VIBES</episode-num>
+    
+    
+    <credits/>
+    
+    
+    <video>
+      
+      
+      <present>yes</present>
+      
+      
+      <colour>yes</colour>
+      
+      
+      <quality>1920x1024</quality>
+      
+    
+    </video>
+    
+    
+    <rating/>
+    
+    
+    <audio>
+      
+      
+      <present>yes</present>
+      
+      
+      <stereo>stereo</stereo>
+      
+    
+    </audio>
+    
+  
+  </programme>
+  
+  
+  <programme start="20261231180000 +0000" stop="20261231184500 +0000" channel="TRACE_URBAN_FR">
+    
+    
+    <prod_key_test/>
+    
+    
+    <title lang="EN">HIT 10</title>
+    
+    
+    <category lang="EN"/>
+    
+    
+    <desc lang="EN">The daily ranking of the 10 best urban tracks of the moment, only on TRACE Urban. </desc>
+    
+    
+    <title lang="FR">HIT 10</title>
+    
+    
+    <category lang="FR"/>
+    
+    
+    <desc lang="FR">Le classement quotidien des 10 meilleurs titres urbains du moment, uniquement sur TRACE Urban.</desc>
+    
+    
+    <title lang="PT">HIT 10</title>
+    
+    
+    <category lang="PT"/>
+    
+    
+    <desc lang="PT">A classificação diária dos 10 melhores títulos urbanos do momento, apenas no TRACE Urban.</desc>
+    
+    
+    <icon src="https://filesapp.trace.tv/test/files/images/source/Trace_TV_Logo_w_1280_h_329.png" width="1920" height="1080"/>
+    
+    
+    <language/>
+    
+    
+    <date>20261231</date>
+    
+    
+    <length units="minutes">2700</length>
+    
+    
+    <episode-num system="421">421</episode-num>
+    
+    
+    <episode-num system="assetID">HIT 10</episode-num>
+    
+    
+    <credits/>
+    
+    
+    <video>
+      
+      
+      <present>yes</present>
+      
+      
+      <colour>yes</colour>
+      
+      
+      <quality>1920x1024</quality>
+      
+    
+    </video>
+    
+    
+    <rating/>
+    
+    
+    <audio>
+      
+      
+      <present>yes</present>
+      
+      
+      <stereo>stereo</stereo>
+      
+    
+    </audio>
+    
+  
+  </programme>
+  
+  
+  <programme start="20261231184500 +0000" stop="20261231200000 +0000" channel="TRACE_URBAN_FR">
+    
+    
+    <prod_key_test/>
+    
+    
+    <title lang="EN">URBAN VIBES</title>
+    
+    
+    <category lang="EN"/>
+    
+    
+    <desc lang="EN">1 hour of non-stop hits to brighten up the end of the morning with URBAN VIBES! </desc>
+    
+    
+    <title lang="FR">URBAN VIBES</title>
+    
+    
+    <category lang="FR"/>
+    
+    
+    <desc lang="FR">1 heure de hits non-stop pour embellir la fin de matinée avec URBAN VIBES !</desc>
+    
+    
+    <title lang="PT">URBAN VIBES</title>
+    
+    
+    <category lang="PT"/>
+    
+    
+    <desc lang="PT">1 hora de êxitos ininterruptos para animar o final da manhã com URBAN VIBES!</desc>
+    
+    
+    <icon src="https://filesapp.trace.tv/test/files/images/source/Trace_TV_Logo_w_1280_h_329.png" width="1920" height="1080"/>
+    
+    
+    <language/>
+    
+    
+    <date>20261231</date>
+    
+    
+    <length units="minutes">4500</length>
+    
+    
+    <episode-num system="252">252</episode-num>
+    
+    
+    <episode-num system="assetID">URBAN VIBES</episode-num>
+    
+    
+    <credits/>
+    
+    
+    <video>
+      
+      
+      <present>yes</present>
+      
+      
+      <colour>yes</colour>
+      
+      
+      <quality>1920x1024</quality>
+      
+    
+    </video>
+    
+    
+    <rating/>
+    
+    
+    <audio>
+      
+      
+      <present>yes</present>
+      
+      
+      <stereo>stereo</stereo>
+      
+    
+    </audio>
+    
+  
+  </programme>
+  
+  
+  <programme start="20261231200000 +0000" stop="20261231210000 +0000" channel="TRACE_URBAN_FR">
+    
+    
+    <prod_key_test/>
+    
+    
+    <title lang="EN">URBAN VIBES</title>
+    
+    
+    <category lang="EN"/>
+    
+    
+    <desc lang="EN">1 hour of non-stop hits to enhance the end of the morning with URBAN VIBES!</desc>
+    
+    
+    <title lang="FR">URBAN VIBES</title>
+    
+    
+    <category lang="FR"/>
+    
+    
+    <desc lang="FR">1 hour of non-stop hits to enhance the end of the morning with URBAN VIBES!</desc>
+    
+    
+    <title lang="PT">URBAN VIBES</title>
+    
+    
+    <category lang="PT"/>
+    
+    
+    <desc lang="PT">1 hora de hits ininterruptos para embelezar o final da manhã com URBAN VIBES!</desc>
+    
+    
+    <icon src="https://filesapp.trace.tv/test/files/images/source/Trace_TV_Logo_w_1280_h_329.png" width="1920" height="1080"/>
+    
+    
+    <language/>
+    
+    
+    <date>20261231</date>
+    
+    
+    <length units="minutes">3600</length>
+    
+    
+    <episode-num system="1610">1610</episode-num>
+    
+    
+    <episode-num system="assetID">URBAN VIBES</episode-num>
+    
+    
+    <credits/>
+    
+    
+    <video>
+      
+      
+      <present>yes</present>
+      
+      
+      <colour>yes</colour>
+      
+      
+      <quality>1920x1024</quality>
+      
+    
+    </video>
+    
+    
+    <rating/>
+    
+    
+    <audio>
+      
+      
+      <present>yes</present>
+      
+      
+      <stereo>stereo</stereo>
+      
+    
+    </audio>
+    
+  
+  </programme>
+  
+  
+  <programme start="20261231210000 +0000" stop="20261231220000 +0000" channel="TRACE_URBAN_FR">
+    
+    
+    <prod_key_test/>
+    
+    
+    <title lang="EN">FOCUS</title>
+    
+    
+    <category lang="EN"/>
+    
+    
+    <desc lang="EN">Focus</desc>
+    
+    
+    <title lang="FR">FOCUS</title>
+    
+    
+    <category lang="FR"/>
+    
+    
+    <desc lang="FR">Focus</desc>
+    
+    
+    <title lang="PT">FOCUS</title>
+    
+    
+    <category lang="PT"/>
+    
+    
+    <desc lang="PT">Focus</desc>
+    
+    
+    <icon src="https://filesapp.trace.tv/test/files/images/source/Trace_TV_Logo_w_1280_h_329.png" width="1920" height="1080"/>
+    
+    
+    <language/>
+    
+    
+    <date>20261231</date>
+    
+    
+    <length units="minutes">3600</length>
+    
+    
+    <episode-num system="180">180</episode-num>
+    
+    
+    <episode-num system="assetID">FOCUS</episode-num>
+    
+    
+    <credits/>
+    
+    
+    <video>
+      
+      
+      <present>yes</present>
+      
+      
+      <colour>yes</colour>
+      
+      
+      <quality>1920x1024</quality>
+      
+    
+    </video>
+    
+    
+    <rating/>
+    
+    
+    <audio>
+      
+      
+      <present>yes</present>
+      
+      
+      <stereo>stereo</stereo>
+      
+    
+    </audio>
+    
+  
+  </programme>
+  
+  
+  <programme start="20261231220000 +0000" stop="20261231230000 +0000" channel="TRACE_URBAN_FR">
+    
+    
+    <prod_key_test/>
+    
+    
+    <title lang="EN">TRACE CLASSICS</title>
+    
+    
+    <category lang="EN"/>
+    
+    
+    <desc lang="EN">TRACE Urban takes you back to the 90's and early 2000s to find the pioneers of urban music. Get ready for an exciting journey through time.</desc>
+    
+    
+    <title lang="FR">TRACE CLASSICS</title>
+    
+    
+    <category lang="FR"/>
+    
+    
+    <desc lang="FR">TRACE Urban takes you back to the 90's and early 2000s to find the pioneers of urban music. Get ready for an exciting journey through time.</desc>
+    
+    
+    <title lang="PT">TRACE CLASSICS</title>
+    
+    
+    <category lang="PT"/>
+    
+    
+    <desc lang="PT">TRACE Urban leva você de volta aos anos 90 e início dos anos 2000 para encontrar os pioneiros da música urbana. Prepare-se para uma emocionante viagem no tempo.</desc>
+    
+    
+    <icon src="https://filesapp.trace.tv/test/files/images/source/Trace_TV_Logo_w_1280_h_329.png" width="1920" height="1080"/>
+    
+    
+    <language/>
+    
+    
+    <date>20261231</date>
+    
+    
+    <length units="minutes">3600</length>
+    
+    
+    <episode-num system="1575">1575</episode-num>
+    
+    
+    <episode-num system="assetID">TRACE CLASSICS</episode-num>
+    
+    
+    <credits/>
+    
+    
+    <video>
+      
+      
+      <present>yes</present>
+      
+      
+      <colour>yes</colour>
+      
+      
+      <quality>1920x1024</quality>
+      
+    
+    </video>
+    
+    
+    <rating/>
+    
+    
+    <audio>
+      
+      
+      <present>yes</present>
+      
+      
+      <stereo>stereo</stereo>
+      
+    
+    </audio>
+    
+  
+  </programme>
+  
+  
+  <programme start="20261231230000 +0000" stop="20270101000000 +0000" channel="TRACE_URBAN_FR">
+    
+    
+    <prod_key_test/>
+    
+    
+    <title lang="EN">STREET CRED</title>
+    
+    
+    <category lang="EN"/>
+    
+    
+    <desc lang="EN">Artists from the French-speaking underground hip hop scene come for a daily dose of authenticity.</desc>
+    
+    
+    <title lang="FR">STREET CRED</title>
+    
+    
+    <category lang="FR"/>
+    
+    
+    <desc lang="FR">Les artistes de la scène underground hip hop francophone s'invitent pour une dose quotidienne d'authenticité.</desc>
+    
+    
+    <title lang="PT">STREET CRED</title>
+    
+    
+    <category lang="PT"/>
+    
+    
+    <desc lang="PT">Artistas da cena hip hop underground de língua francesa vêm em busca de uma dose diária de autenticidade.</desc>
+    
+    
+    <icon src="https://filesapp.trace.tv/test/files/images/source/Trace_TV_Logo_w_1280_h_329.png" width="1920" height="1080"/>
+    
+    
+    <language/>
+    
+    
+    <date>20261231</date>
+    
+    
+    <length units="minutes">3600</length>
+    
+    
+    <episode-num system="2000">2000</episode-num>
     
     
     <episode-num system="assetID">STREET CRED</episode-num>
